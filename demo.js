@@ -674,8 +674,8 @@
     var takeOutRateEl = document.getElementById('reh-takeout-rate');
 
     function foodRateOn(isoDate) {
-      // Matches the bill-stage preview rule documented in readme/facts (2027-04-01 to 2029-03-31: 0% preview only)
-      return (isoDate >= '2027-04-01' && isoDate <= '2029-03-31') ? 0 : 8;
+      // Reiwa 8 Act No. 102: food is taxed at 1% from 2027-04-01 to 2029-03-31 (NTA Q&A 1-1).
+      return (isoDate >= '2027-04-01' && isoDate <= '2029-03-31') ? 1 : 8;
     }
 
     function render() {
@@ -690,7 +690,11 @@
       var gDeliv = net + Math.floor(net * rDeliv / 100);
       var diff = gDeliv - gOrder;
 
-      if (rOrder !== rDeliv) {
+      if (dd < od) {
+        statusEl.className = 'reh-status is-hold';
+        statusEl.textContent = '引渡日が注文日より前です。日付を選び直してください。';
+        detailEl.textContent = '';
+      } else if (rOrder !== rDeliv) {
         statusEl.className = 'reh-status is-hold';
         statusEl.textContent = '⚠ 税率変更をまたぐ注文を検知：購入時 ' + rOrder + '%（' + yen(gOrder) + '）→ 引渡時 ' + rDeliv + '%（' + yen(gDeliv) + '）';
         detailEl.innerHTML = '無料版の「引渡し・領収記録」が税率差（<b>' + yen(diff) + '</b>）を自動検知し、<b>誤った税率のまま帳票が出ないよう発行を保留</b>。「引渡し後の差額精算」画面で差額・返金を照合して承認記録してから発行する設計です。';
