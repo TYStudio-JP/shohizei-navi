@@ -137,7 +137,7 @@
 					<div class="ba-before"><dt>いま</dt><dd>税率ごとに売上と返金を集計し、会計ソフトに打ち込み、税理士に送る資料を集める。</dd></div>
 					<div class="ba-after"><dt>Pro を使うと</dt><dd>税率別の売上と返金、確認が必要な点、帳票の一覧、入金待ちの注文を、1つの ZIP で受け取る。仕訳の CSV も書き出せる。</dd></div>
 				</dl>
-				<div class="cant"><b>できないこと・先に知ってほしいこと</b><ul><li>弥生会計（デスクトップ版）、freee 会計、マネーフォワード クラウド会計に向けた形式です。<strong>実際のソフトでの取り込みは、まだ確かめていません</strong>。</li><li>決済手数料と、支払い方法ごとの内訳は入りません。</li><li>勘定科目と税区分は、店と経理の担当者が決めます。</li></ul></div>
+				<div class="cant"><b>できないこと・先に知ってほしいこと</b><ul><li>弥生会計（デスクトップ版）と freee 会計の形式で書き出します。マネーフォワード クラウド会計向けは、弥生会計の形式のファイルです。<strong>実際のソフトでの取り込みは、まだ確かめていません</strong>。</li><li>決済手数料と、支払い方法ごとの内訳は入りません。</li><li>勘定科目と税区分は、店と経理の担当者が決めます。</li></ul></div>
 			</div>
 			<figure class="shot">
 	<a href="img/monthly-materials-review.webp" data-zoom><img src="img/monthly-materials-review.webp" width="1280" height="736" alt="月次の売上資料の確認画面。ZIP に入るファイルと、入っていないものの一覧" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
@@ -657,7 +657,7 @@
 			<li id="shipping"><h3>送り状 CSV・ピッキング一覧</h3><p>4つの形式の送り状 CSV と、商品ごとの合計数を出します。代引として扱う支払い方法も選べます。</p><p class="feat-note">ヤマトの形式には、契約の顧客コードと運賃管理番号が必要です。クリックポストは代引に使えず、1つのファイルに40件までです。</p></li>
 			<li id="reminders"><h3>未入金の催促・期限の管理</h3><p>決めた日数で催促メールを送ります。自分で送るときと、まとめてキャンセルするときは、確認画面で対象を確かめます。</p><p class="feat-note">最初はオフです。有効にした後の注文だけにするか、以前の注文も含めるかを選べます。自動ではキャンセルしません。</p></li>
 			<li id="self-receipt"><h3>セルフ領収書・帳票の保管</h3><p>購入者が自分で領収書を発行します。店は、期間を選んで帳票の控えと一覧を ZIP で保存できます。</p><p class="feat-note">2,000件を超える期間は、複数の ZIP に分かれます。電子保存の要件は税理士にご確認ください。</p></li>
-			<li id="journal"><h3>会計ソフト用の仕訳</h3><p>月の売上と返金を、弥生、freee、マネーフォワードに向けた形式の CSV にします。税区分に税率がないときや、軽減税率に合わないときは止めます。</p><p class="feat-note">各社のソフトでの取り込みは、まだ確かめていません。</p></li>
+			<li id="journal"><h3>会計ソフト用の仕訳</h3><p>月の売上と返金を、弥生会計か freee 会計の形式の CSV にします（マネーフォワード クラウド会計向けは、弥生会計の形式）。税区分に税率がないときや、軽減税率に合わないときは止めます。</p><p class="feat-note">各社のソフトでの取り込みは、まだ確かめていません。</p></li>
 			<li id="monthly"><h3>月次の売上資料</h3><p>1か月分の売上、返金、確認が必要な点などを、1つの ZIP にまとめます。渡したあとに数字が変わった月も調べられます。</p><p class="feat-note">売上は、注文を受けた月で数えます。</p></li>
 			<li id="bank"><h3>銀行明細の入金照合</h3><p>明細の CSV と入金待ちの注文を見比べ、承認した注文だけを入金済みにします。同じ入金は2回承認できません。</p><p class="feat-note">明細は 2MB・5,000行までです。発行した領収書がある注文などは、承認を取り消せません。</p></li>
 			<li id="design"><h3>帳票デザイン</h3><p>ロゴ、印影、下線の色、余白、並び順を変えられます。</p><p class="feat-note">画像は PNG か JPEG で、256 KiB・縦横4,096ピクセルまでです。</p></li>
@@ -714,7 +714,7 @@
 					<tr data-cat="pro daily"><th scope="row">送り状 CSV（ヤマト B2・佐川 e飛伝III・ゆうプリR・クリックポスト形式）とピッキング一覧</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
 					<tr data-cat="pro daily"><th scope="row">未入金注文の自動催促メールと、期限超過注文の一括キャンセル（確認チェック付き）</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
 					<tr data-cat="pro daily"><th scope="row">購入者セルフ領収書（宛名・但し書き指定・初回固定・再発行表示）と帳票アーカイブ ZIP</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="pro acct"><th scope="row">会計ソフト用の仕訳 CSV（弥生会計・freee 会計・マネーフォワード クラウド会計向け）</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="pro acct"><th scope="row">会計ソフト用の仕訳 CSV（弥生会計・freee 会計の形式。マネーフォワード クラウド会計向けは弥生会計の形式）</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
 					<tr data-cat="pro acct"><th scope="row">月次の売上資料（1か月分を1つの ZIP に＋過去月の変化確認）</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
 					<tr data-cat="pro acct"><th scope="row">銀行明細の入金照合</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
 					<tr data-cat="pro daily"><th scope="row">帳票デザイン（ロゴ・印影・見出しの下線色・配置・余白・順序）</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
