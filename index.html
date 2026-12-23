@@ -3,125 +3,194 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TY 消費税ナビ Pro｜WooCommerce の帳票自動発行・送り状 CSV・未入金催促・セルフ領収書・仕訳 CSV・入金照合</title>
-<meta name="description" content="WooCommerce で販売する日本の店舗向け。無料の TY 消費税ナビに足して使う追加プラグインです。適格請求書・領収書・納品書の自動発行と一括発行、ヤマト・佐川・日本郵便向けの送り状 CSV とピッキング一覧、未入金催促、購入者セルフ領収書と帳票アーカイブ ZIP、会計ソフト用の仕訳 CSV、月次の売上資料、銀行明細の入金照合、帳票デザイン、複数店舗の管理を加えます。14日間無料で試せます（カード登録不要）。">
+<title>TY 消費税ナビ Pro｜WooCommerce の領収書・送り状・振込確認・月末の経理をまとめて軽く</title>
+<meta name="description" content="WooCommerce で販売する日本の店のための追加プラグイン。領収書などの帳票の自動発行、送り状 CSV、銀行明細と注文の照合、会計ソフト用の仕訳 CSV を加えます。1サイト年額$39、買い切り$79。14日間無料（カード登録不要）、14日以内は全額返金。">
 <link rel="canonical" href="https://tystudio-jp.github.io/shohizei-navi/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="TY 消費税ナビ Pro">
-<meta property="og:title" content="TY 消費税ナビ Pro（WooCommerce 用）">
-<meta property="og:description" content="WooCommerce の日本の店舗の日次・月次業務をまとめて省力化。帳票の自動・一括発行、送り状 CSV・ピッキング一覧、未入金催促、購入者セルフ領収書・帳票アーカイブ ZIP、会計ソフト用の仕訳 CSV、入金照合を加えます。">
-<meta property="og:image" content="https://tystudio-jp.github.io/shohizei-navi/img/og.png">
+<meta property="og:title" content="TY 消費税ナビ Pro｜WooCommerce の店の手作業を軽くする">
+<meta property="og:description" content="朝の送り状、領収書の依頼、振込の確認、月末の経理。WooCommerce の店の手作業を軽くする追加プラグインです。14日間無料、カード登録不要。">
+<meta property="og:image" content="https://tystudio-jp.github.io/shohizei-navi/img/og.png?v=20261224">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="TY 消費税ナビ Pro。WooCommerce の帳票自動発行・送り状 CSV・未入金催促・セルフ領収書・仕訳 CSV・入金照合">
+<meta property="og:image:alt" content="TY 消費税ナビ Pro。朝の送り状、領収書の依頼、振込の確認、月末の経理を軽くする WooCommerce 用の追加プラグイン">
 <meta property="og:url" content="https://tystudio-jp.github.io/shohizei-navi/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.png">
-<link rel="stylesheet" href="style.css?v=20261222">
+<link rel="stylesheet" href="style.css?v=20261224">
 <!-- structured-data -->
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tystudio-jp.github.io/#org","name":"TYStudio","url":"https://tystudio-jp.github.io/","logo":"https://tystudio-jp.github.io/img/tystudio-mark.png","description":"日本のお店や会社の WordPress サイト向けのプラグインと、Windows アプリを作っています。","sameAs":["https://profiles.wordpress.org/tystudiojp/","https://github.com/TYStudio-JP","https://x.com/TYStudioJP"]},{"@type":"SoftwareApplication","@id":"https://tystudio-jp.github.io/shohizei-navi/#software","name":"TY 消費税ナビ","description":"WooCommerce の日本の店舗向けに、購入時の明細ごとの消費税区分と税額の記録、適格請求書など5種類の帳票の発行、月次の売上と返金の集計、注文の監査、日本向けの購入手続きを加える WordPress プラグイン。商品の消費税区分を自動で判断する機能はありません。","url":"https://tystudio-jp.github.io/shohizei-navi/","image":"https://tystudio-jp.github.io/img/tax-shipping.webp","applicationCategory":"BusinessApplication","publisher":{"@id":"https://tystudio-jp.github.io/#org"},"alternateName":"TYStudio Japanese Tax and Store Records","applicationSubCategory":"WordPress plugin","operatingSystem":"WordPress","offers":[{"@type":"Offer","name":"無料版","price":"0","priceCurrency":"USD","url":"https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/"},{"@type":"AggregateOffer","name":"Pro（年額）","lowPrice":"39","highPrice":"149","priceCurrency":"USD","offerCount":"3","url":"https://tystudio-jp.github.io/shohizei-navi/"},{"@type":"AggregateOffer","name":"Pro（買い切り）","lowPrice":"79","highPrice":"299","priceCurrency":"USD","offerCount":"3","url":"https://tystudio-jp.github.io/shohizei-navi/"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TYStudio","item":"https://tystudio-jp.github.io/"},{"@type":"ListItem","position":2,"name":"TY 消費税ナビ","item":"https://tystudio-jp.github.io/shohizei-navi/"}]},{"@type":"FAQPage","@id":"https://tystudio-jp.github.io/shohizei-navi/#faq","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"無料版だけでも使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。注文ごとの税額の記録、5種類の帳票の発行、月別の売上と返金、注文の監査、商品の一括変更、日本向けの購入手続きは、無料版の機能です。件数や期間の制限もありません。帳票の発行や月末の作業の回数が多く、手間を減らしたいときに Pro をお使いください。"}},{"@type":"Question","name":"自動発行の帳票は、だれが確認するのですか？","acceptedAnswer":{"@type":"Answer","text":"自動発行では、注文ごとの確認画面を通しません。そのかわり、無料版の「注文の帳票」画面と同じ確認を通った注文だけを発行し、通らなかった注文は発行せずに、理由と一緒に一覧と注文メモに残します。発行者・登録番号・端数処理は「帳票設定」に保存した内容を使い、スタッフがログインしていない間は、管理者が選んだ担当スタッフの名義で発行します。帳票の内容の責任は店舗にあります。オンにする前に、手で発行した帳票と見比べて、設定を確かめてください。"}},{"@type":"Question","name":"税理士に確認が必要なのは、どんな点ですか？","acceptedAnswer":{"@type":"Answer","text":"次の点は、ソフトでは決めません。店舗と税理士などの専門家で決めてください。 商品ごとの消費税区分（無料版の「商品の一括変更と履歴」で店舗が設定します） 帳票の端数処理と、自動発行の帳票の取引年月日を注文日にするか発行日にするか 仕訳 CSV の勘定科目と、会計ソフトの税区分の選び方 月次の売上資料の数え方（作成した月に数え、返金は返金を作成した月に数える）が、店舗の経理に合っているか 返品や返金のときの適格返還請求書の発行（自動では発行しません）"}},{"@type":"Question","name":"会計ソフト用の仕訳 CSV は、どんな形式ですか？","acceptedAnswer":{"@type":"Answer","text":"弥生会計（デスクトップ版）の仕訳インポート形式（25項目）で書き出します。freee 会計の他社会計ソフトインポート用の CSV を書き出します。マネーフォワード クラウド会計向けには、弥生会計の仕訳インポート形式のファイルを用意します。各社の会計ソフトでの実際の取り込みは、まだ確かめていません。お試しの期間に、少ない件数で取り込み結果を確かめてください。"}},{"@type":"Question","name":"どの銀行の明細に対応していますか？","acceptedAnswer":{"@type":"Answer","text":"実際の銀行のファイルでは、まだ確かめていません。銀行ごとの対応の一覧もありません。インターネットバンキングからダウンロードした CSV（UTF-8 または Shift_JIS）を読み込み、列は見出しの名前から判別します。判別できない列は自分で割り当て、割り当てに名前を付けて保存できます。お試しの間に、お使いの銀行の明細で確かめてください。新しい種類のファイルを使うときは、毎回、列の割り当てを確かめてください。"}},{"@type":"Question","name":"送り状 CSV はどの配送会社に対応していますか？","acceptedAnswer":{"@type":"Answer","text":"ヤマト運輸 B2 クラウド形式、佐川急便 e飛伝III 形式、日本郵便 ゆうプリR 形式、日本郵便 クリックポスト形式の4種類を用意しています。文字コードは Shift-JIS と UTF-8（BOM 付き）から選べます。各社の送り状発行ソフトでの実際の取り込みは、まだ確かめていません。お試しの期間に、少ない件数でテスト取り込みを確かめてください。"}},{"@type":"Question","name":"購入者のセルフ領収書で、宛名を変えた二重発行は防げますか？","acceptedAnswer":{"@type":"Answer","text":"「初回発行後に固定」をオン（初期値）にしておくと、購入者が1回目に確定した宛名と但し書きが注文に固定され、2回目以降の印刷では宛名と但し書きを変更できず、領収書に「再発行（2回目）」と表示されます。"}},{"@type":"Question","name":"Pro を外したら、発行済みの帳票はどうなりますか？","acceptedAnswer":{"@type":"Answer","text":"発行済みの帳票はそのまま残り、無料版の「注文の帳票」画面で開けます。Pro を「プラグイン」画面で削除すると、保存した店舗の接続、複数店舗の税率表の下書き、入金照合の下書き、同じ入金を同時に2回承認しないための一時的な記録、予約中の帳票の自動発行、入金照合の下書きを片付ける予約、未入金催促の定期実行予約を削除します。発行済みの帳票、帳票デザイン、送り状 CSV の荷送人設定と出力履歴、未入金催促の設定と催促履歴、購入者セルフ領収書の設定と発行履歴、会計ソフト用の仕訳の設定と最後に書き出した記録、自動発行の設定、注文ごとの自動発行の結果（一覧から外した記録を含む）と注文メモ、月次の売上資料の記録、店舗の状況レポート、税率表の依頼の記録、入金照合の設定と注文に記録した入金は残ります。マルチサイトでは、すべてのサイトで同じように削除します。"}},{"@type":"Question","name":"ライセンスが有効でない間は、どうなりますか？","acceptedAnswer":{"@type":"Answer","text":"各画面に、その機能でできること、止まること、そのまま残るものを表示します。残るものは次のとおりです。 帳票の自動発行・一括発行：発行済みの帳票と、自動発行の設定 送り状 CSV・ピッキング一覧：保存した荷送人情報と、各注文の過去の出力日時 未入金催促・期限管理：保存した催促設定と、各注文の催促履歴 購入者セルフ領収書・帳票アーカイブ：保存した設定と、発行済みの帳票・セルフ領収書の履歴 会計ソフト用の仕訳：保存した勘定科目と税区分（ダウンロード済みのファイルには影響しません） 月次の売上資料：これまでの資料の記録 帳票デザイン：保存したデザイン（発行済みの帳票のデザインは変わりません） 入金照合：入金済みにした注文と、「履歴」タブ 複数店舗の機能：各店舗ですでに変更した価格・消費税区分・税率表、保存済みのレポート ライセンスが有効でない間にステータスが変わった注文には、自動で帳票を発行しません。必要な帳票は「注文の帳票」画面で発行してください。 年額を更新しなかった場合は、ライセンスが有効でない状態にはならず、Pro の機能はそのまま使えます。止まるのは新しい版の受け取りとサポートです。"}},{"@type":"Question","name":"お試しが終わったらどうなりますか？終了の手続きは必要ですか？","acceptedAnswer":{"@type":"Answer","text":"14日が過ぎても料金はかかりません。カードを登録していないので、終了の手続きも要りません。お試しが終わると Pro の操作は止まり、発行済みの帳票と保存した設定は残ります。購入して届いたライセンスキーを「Pro のライセンス」で入れれば、そのまま続けられます。"}},{"@type":"Question","name":"返金はできますか？","acceptedAnswer":{"@type":"Answer","text":"購入から14日以内なら、理由を問わず全額返金します。お問い合わせフォームで「返金のご希望」を選んでご連絡ください。お支払いはドル建てのため、円で戻る額は、為替によって請求のときと変わることがあります。"}},{"@type":"Question","name":"複数のサイトで使えますか？","acceptedAnswer":{"@type":"Answer","text":"無料版は、何サイトでも無料で使えます。Pro は、1サイト・5サイト・サイト数無制限から選べます。数えるのは Pro を入れるサイトです。複数店舗の機能で接続される側の店舗には、無料版だけを入れれば足ります。"}},{"@type":"Question","name":"マルチサイトで使えますか？","acceptedAnswer":{"@type":"Answer","text":"ネットワークで有効化した状態での複数店舗の価格変更と、Pro を削除したときの後片付けは、自動の試験で確かめています。マルチサイトでのライセンスの数え方は、購入前にお問い合わせください。"}},{"@type":"Question","name":"一緒に使えるプラグインは？","acceptedAnswer":{"@type":"Answer","text":"WooCommerce：必須です。試験しているのは 11.2.2 と 11.3.1 です。 TY 消費税ナビ（無料版）：必須です。有効にしたまま Pro を追加します。 TY Tax JP PDF Mail（無料の拡張）：有効にしていると、発行した適格請求書を注文完了メールなどに PDF で添付します。 Japanized for WooCommerce：有効な場合は、住所・配達・支払いの設定はそちらが優先され、無料版の購入手続きと支払いの設定は使われません。 入金照合で読むふりがなは、無料版の購入手続きが保存するものです。ほかのプラグインが保存するふりがなは、保存先の名前を設定に足せば読めますが、どのプラグインの保存先かは確かめていません。"}},{"@type":"Question","name":"外部にデータを送りますか？","acceptedAnswer":{"@type":"Answer","text":"無料版は、外部のサービスと通信しません。Pro が外部と通信するのは、ライセンスの有効化と契約状態の照合のために Freemius とやりとりするときと、複数店舗の機能で、店舗が登録した接続先に HTTPS で接続するときだけです。入金照合で読み込んだ明細は、このサイトのサーバーで読み、外部には送りません。"}},{"@type":"Question","name":"Pro の購入の領収書は出ますか？適格請求書になりますか？","acceptedAnswer":{"@type":"Answer","text":"購入後、英語の領収書（PDF）がメールで届きます。販売元は Freemius（米国）です。日本の適格請求書として扱えるかどうかは確かめていないので、必要な場合は購入前にお問い合わせください。 なお、Pro が店舗のお客様向けに発行する帳票とは別のものです。"}},{"@type":"Question","name":"管理画面は日本語ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。無料版も Pro も日本語訳を同梱していて、WordPress の言語が日本語なら日本語で表示されます。"}},{"@type":"Question","name":"問い合わせはどこからできますか？","acceptedAnswer":{"@type":"Answer","text":"購入前のご質問と、Pro（お試しを含む）のご質問は、お問い合わせフォームからどうぞ。日本語で、通常3営業日以内にメールで返信します。無料版の使い方のご質問は、WordPress.org のサポートフォーラムでも受け付けます。注文番号・氏名・住所などの個人情報は書かないでください。個別の商品の税率など、税務上の判断にはお答えできません。"}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tystudio-jp.github.io/#org","name":"TYStudio","url":"https://tystudio-jp.github.io/","logo":"https://tystudio-jp.github.io/img/tystudio-mark.png","description":"日本のお店や会社の WordPress サイト向けのプラグインと、Windows アプリを作っています。","sameAs":["https://profiles.wordpress.org/tystudiojp/","https://github.com/TYStudio-JP","https://x.com/TYStudioJP"]},{"@type":"SoftwareApplication","@id":"https://tystudio-jp.github.io/shohizei-navi/#software","name":"TY 消費税ナビ","description":"WooCommerce の日本の店舗向けに、購入時の明細ごとの消費税区分と税額の記録、適格請求書など5種類の帳票の発行、月次の売上と返金の集計、注文の監査、日本向けの購入手続きを加える WordPress プラグイン。商品の消費税区分を自動で判断する機能はありません。","url":"https://tystudio-jp.github.io/shohizei-navi/","image":"https://tystudio-jp.github.io/img/tax-shipping.webp","applicationCategory":"BusinessApplication","publisher":{"@id":"https://tystudio-jp.github.io/#org"},"alternateName":"TYStudio Japanese Tax and Store Records","applicationSubCategory":"WordPress plugin","operatingSystem":"WordPress","offers":[{"@type":"Offer","name":"無料版","price":"0","priceCurrency":"USD","url":"https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/"},{"@type":"AggregateOffer","name":"Pro（年額）","lowPrice":"39","highPrice":"149","priceCurrency":"USD","offerCount":"3","url":"https://tystudio-jp.github.io/shohizei-navi/"},{"@type":"AggregateOffer","name":"Pro（買い切り）","lowPrice":"79","highPrice":"299","priceCurrency":"USD","offerCount":"3","url":"https://tystudio-jp.github.io/shohizei-navi/"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TYStudio","item":"https://tystudio-jp.github.io/"},{"@type":"ListItem","position":2,"name":"TY 消費税ナビ","item":"https://tystudio-jp.github.io/shohizei-navi/"}]},{"@type":"FAQPage","@id":"https://tystudio-jp.github.io/shohizei-navi/#faq","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"お試しが終わると、勝手に料金がかかりますか？","acceptedAnswer":{"@type":"Answer","text":"かかりません。お試しではカードを登録しないので、終了の手続きも要りません。14日が過ぎると Pro の操作が止まり、発行した帳票と設定は残ります。購入してライセンスキーを入れれば、続きから使えます。"}},{"@type":"Question","name":"年額の更新を止めたら、使えなくなりますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。入れてある版の Pro の機能は、期間が終わったあとも使えます。止まるのは、新しい版の受け取りとサポートです。ただし、返金を受けたときや、契約を解約してライセンスが有効でなくなったときは、Pro の機能が止まります。更新だけを止めたい場合に迷ったら、手続きの前にお問い合わせください。"}},{"@type":"Question","name":"返金はできますか？","acceptedAnswer":{"@type":"Answer","text":"購入から14日以内なら、理由を問わず全額返金します。お問い合わせフォームで「返金のご希望」を選んでご連絡ください。支払いは米ドルなので、円で戻る額は、為替によって請求のときと変わることがあります。"}},{"@type":"Question","name":"Pro の購入の領収書は、適格請求書になりますか？","acceptedAnswer":{"@type":"Answer","text":"日本の適格請求書として扱えるかどうかは、確かめていません。販売元は Freemius（米国）です。必要な場合は、購入前にお問い合わせください。なお、Pro が店のお客様向けに発行する帳票とは別のものです。"}},{"@type":"Question","name":"複数のサイトで使えますか？","acceptedAnswer":{"@type":"Answer","text":"無料版は、何サイトでも使えます。Pro は、入れるサイトの数で1サイト・5サイト・無制限から選びます。複数店舗の機能で管理される側の店舗には、無料版だけを入れれば足ります。マルチサイトでのライセンスの数え方は、購入前にお問い合わせください。"}},{"@type":"Question","name":"送り状 CSV は、そのまま送り状ソフトで使えますか？","acceptedAnswer":{"@type":"Answer","text":"列の並びは、配送会社が公開している取り込みの仕様に合わせています。ただし、実際のソフトでの取り込みはまだ確かめていません。発送に使う前に、少ない件数で試してください。佐川急便は取り込みの画面で共通テンプレートを選び、ゆうプリR は配送の種類の登録が必要です。ヤマトは、契約の顧客コードと運賃管理番号を先に設定します。 版 1.0.0 で送り状 CSV を使っていた店は、画面のボタンで切り替えるまで、以前の列の並びのままです。"}},{"@type":"Question","name":"どの銀行の明細で使えますか？","acceptedAnswer":{"@type":"Answer","text":"実際の銀行のファイルでは、まだ確かめていません。CSV（UTF-8 か Shift_JIS、2MB・5,000行まで）を読み込み、見出しから列を判別します。判別できない列は自分で割り当てて、名前を付けて保存できます。お使いの銀行の明細は、お試しの間に確かめてください。"}},{"@type":"Question","name":"催促メールが、間違って送られることはありませんか？","acceptedAnswer":{"@type":"Answer","text":"自動の催促は、最初はオフです。オンにするときに、その後の注文だけにするか、以前の注文も含めるかを選べます。自分で送るときは、件数、送信先、本文を確認画面で確かめます。期限超過の日になった注文には、自動では送りません（催促の日を同じ日にした場合は、その日だけ送ります）。3日以上動いていなかったときは止まり、確認して再開するまで送りません。 銀行への入金が注文に反映される前に、行き違いで届くことはあります。初期の文面には、そのお断りを入れてあります。"}},{"@type":"Question","name":"会計ソフト用の仕訳は、どんな形式ですか？","acceptedAnswer":{"@type":"Answer","text":"弥生会計（デスクトップ版）と freee 会計は、それぞれの仕訳を読み込むための形式です。マネーフォワード クラウド会計向けは、弥生会計の形式のファイルを用意します。各社のソフトでの実際の取り込みは、まだ確かめていません。"}},{"@type":"Question","name":"自動発行の帳票は、だれが確認しますか？","acceptedAnswer":{"@type":"Answer","text":"自動発行では、1件ずつの確認画面を通りません。そのかわり、無料版で発行するときと同じ点検を通った注文だけに発行し、通らなかった注文は理由と一緒に一覧に残します。帳票の内容の責任は店にあります。オンにする前に、手で発行した帳票と見比べてください。"}},{"@type":"Question","name":"プラグインを入れる前の注文にも、領収書を出せますか？","acceptedAnswer":{"@type":"Answer","text":"出せません。購入手続きのときに記録した消費税区分をもとに発行するためです。商品に消費税区分を設定する前の注文と、管理画面で作った注文も同じです。金額を載せないギフト納品書だけは、無料版で発行できます。"}},{"@type":"Question","name":"帳票は PDF で保存できますか？","acceptedAnswer":{"@type":"Answer","text":"帳票を開いて、ブラウザーの印刷機能で「PDF に保存」を選んでください。帳票の PDF を注文メールに自動で添付する機能は、いまはありません。"}},{"@type":"Question","name":"領収書の宛名を変えて、何枚も発行されませんか？","acceptedAnswer":{"@type":"Answer","text":"「初回発行後に固定」がオン（初期値）なら、1回目の宛名と但し書きで固定されます。2回目からは変更できず、「再発行」と表示されます。"}},{"@type":"Question","name":"ほかの日本向けプラグインと一緒に使えますか？","acceptedAnswer":{"@type":"Answer","text":"Japanized for WooCommerce が有効な場合は、住所、配達、支払いの設定はそちらが優先されます。無料版の購入手続きと支払いの設定は使いません。入金照合は注文のふりがなを使います。ほかのプラグインが保存したふりがなは、保存先の名前を設定に足すと読めますが、どのプラグインで読めるかは確かめていません。"}},{"@type":"Question","name":"管理画面は日本語ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。WordPress の言語が日本語なら、無料版も Pro も日本語で表示されます。"}},{"@type":"Question","name":"質問はどこからできますか？","acceptedAnswer":{"@type":"Answer","text":"購入前の質問と Pro（お試しを含む）の質問は、お問い合わせフォームからどうぞ。日本語で、通常3営業日以内にメールで返信します。無料版の使い方は、WordPress.org のフォーラムでも受け付けます。お客様の氏名や住所などの個人情報は書かないでください。個別の商品の税率など、税務の判断にはお答えできません。"}}]}]}</script>
 <!-- /structured-data -->
 </head>
 <body>
+<a class="skip" href="#main">本文へ移動</a>
 
 <header class="top">
 	<div class="wrap">
 		<a class="brand" href="./"><img src="img/icon.png" width="32" height="32" alt="">TY 消費税ナビ Pro<small>by TYStudio</small></a>
 		<nav class="nav" aria-label="ページ内メニュー">
-			<a href="#studio">10秒帳票体験</a>
-			<a href="#ops-sim">6面連動デモ</a>
-			<a href="#bank-sim">入金照合</a>
-			<a href="#pro">Pro 10機能</a>
-			<a href="#compare">比較</a>
+			<a href="#worries">楽になること</a>
+			<a href="#bank-sim">体験</a>
+			<a href="#fit-diag">うちに合う？</a>
 			<a href="#price">価格</a>
-			<a href="#faq">FAQ</a>
+			<a href="#trust">安心のために</a>
+			<a href="#faq">質問</a>
 		</nav>
 		<div class="head-acts">
-			<a class="btn btn-ghost btn-sm" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/?preview=1">無料版をブラウザで試す</a>
-			<a class="btn btn-amber btn-sm" href="#try">14日間 無料で試す</a>
+			<a class="btn btn-amber btn-sm" data-checkout="trial" href="https://checkout.freemius.com/plugin/47471/plan/83558/?trial=free&amp;language=ja_JP">14日間 無料で試す</a>
 		</div>
 	</div>
 </header>
 
-<main>
+<main id="main">
 
-<!-- ================================= HERO ================================= -->
 <section class="hero">
 	<div class="wrap hero-grid">
 		<div>
-			<span class="kicker">WooCommerce の日本の店舗向け・無料版に足して使う追加プラグイン</span>
-			<h1>注文が入るたびの帳票も、<br>朝の出荷も、月末の仕訳も。</h1>
-			<p class="hero-lead">適格請求書・領収書・納品書の自動・一括発行から、ヤマト B2・佐川 e飛伝III・ゆうプリR・クリックポスト向けの送り状 CSV とピッキング一覧、未入金催促、購入者セルフ領収書、会計ソフト仕訳 CSV、銀行明細の入金照合までを1つにまとめました。</p>
-			<div class="hero-chips">
-				<span class="hero-chip">初期状態はすべてオフ（安全設計）</span>
-				<span class="hero-chip">代引き領収書の誤発行ガード</span>
-				<span class="hero-chip">銀行明細は外部送信なし</span>
-			</div>
+			<p class="hero-for">WooCommerce で販売する、日本の店のための追加プラグイン</p>
+			<h1>領収書、送り状、振込確認、月末の経理。その手作業を、注文の記録からまとめて減らします。</h1>
+			<p class="hero-lead">決めた条件で帳票を自動発行。送り状の CSV はまとめて書き出し。振込は銀行の明細と見比べた候補を確かめて、承認した注文だけを入金済みにします。</p>
+			<!-- CHECKOUT CONFIG（価格の写し）: 1サイト年額 $39・約5,900円、買い切り $79・約11,900円。月あたりは 5,900÷12 を10円単位に丸めた目安 -->
+			<ul class="facts">
+				<li><b>年額 $39</b><span>約5,900円（1サイト）</span></li>
+				<li><b>買い切り $79</b><span>約11,900円（1サイト）</span></li>
+				<li><b>14日間 無料</b><span>カード登録不要</span></li>
+				<li><b>14日以内 全額返金</b><span>理由は問いません</span></li>
+			</ul>
 			<div class="cta-row">
-				<a class="btn btn-amber" href="#try">14日間 無料で試す（カード不要）</a>
-				<a class="btn btn-ghost" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/?preview=1">無料版をブラウザで試す</a>
-				<a class="btn btn-ghost btn-sm" href="#studio">下で10秒体験する ↓</a>
+				<a class="btn btn-amber btn-lg" data-checkout="trial" href="https://checkout.freemius.com/plugin/47471/plan/83558/?trial=free&amp;language=ja_JP">14日間 無料で試す</a>
+				<a class="btn btn-ghost" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/">まず無料版を使う</a>
 			</div>
-			<!-- CHECKOUT CONFIG（価格の写し）: 1サイト年額 $39・約5,900円。月あたりは 5,900÷12 を10円単位に丸めた目安 -->
-			<p class="hero-price-line">お試しのあとは 1サイト 年額 $39（約5,900円・月あたり約490円）から。<a href="#price">価格を見る</a> ／ <a href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/">無料版（WordPress.org）</a></p>
-			<p class="note">Pro は無料の TY 消費税ナビと WooCommerce を有効にしたサイトに追加して使います。申し込み画面は英語です（<a href="#flow" style="color:#fde68a">6か所ピン解説</a>）。</p>
+			<p class="note">Pro は、無料版の TY 消費税ナビと WooCommerce を入れたサイトに追加します。円は1ドル＝150円で計算した目安です。</p>
 		</div>
-
-		<div class="hero-console" id="hero-stage">
-			<div class="hero-console-bar">
-				<div class="hero-tabs" role="tablist" aria-label="実機画面の切り替え">
-					<button type="button" class="hero-tab is-active" role="tab" aria-selected="true" data-hero-tab="auto">① 自動発行</button>
-					<button type="button" class="hero-tab" role="tab" aria-selected="false" data-hero-tab="ship">② 送り状CSV</button>
-					<button type="button" class="hero-tab" role="tab" aria-selected="false" data-hero-tab="bank">③ 入金照合</button>
-					<button type="button" class="hero-tab" role="tab" aria-selected="false" data-hero-tab="self">④ セルフ領収書</button>
-				</div>
-			</div>
-			<div class="hero-flow-strip">注文受付 → 税率別記録（無料） → 自動発行 → 出荷CSV → 入金照合 → 仕訳CSV</div>
-
-			<div class="hero-panel" data-hero-panel="auto">
-				<img src="img/hero-auto-documents.webp" width="1280" height="1508" alt="帳票の自動発行の画面" data-zoom decoding="async">
-				<div class="hero-panel-cap"><span>入金待ち・入金済み・完了の場面ごとに自動発行（代引き領収書は除外）</span><span>クリックで拡大</span></div>
-			</div>
-			<div class="hero-panel" data-hero-panel="ship" hidden>
-				<img src="img/shipping-csv-picking.webp" width="1280" height="920" alt="送り状 CSV とピッキング一覧の画面" data-zoom loading="lazy" decoding="async">
-				<div class="hero-panel-cap"><span>ヤマト B2・佐川 e飛伝III・ゆうプリR・クリックポスト CSV＋ピッキング合計</span><span>クリックで拡大</span></div>
-			</div>
-			<div class="hero-panel" data-hero-panel="bank" hidden>
-				<img src="img/deposit-matching-candidates.webp" width="1280" height="1411" alt="入金照合の候補の画面" data-zoom loading="lazy" decoding="async">
-				<div class="hero-panel-cap"><span>振込手数料の差額・和暦・複数注文まとめ払いを理由つきで候補表示</span><span>クリックで拡大</span></div>
-			</div>
-			<div class="hero-panel" data-hero-panel="self" hidden>
-				<img src="img/self-receipt-archive.webp" width="1280" height="900" alt="セルフ領収書と帳票アーカイブの画面" data-zoom loading="lazy" decoding="async">
-				<div class="hero-panel-cap"><span>購入者の任意宛名＋初回固定＆再発行表示／期間指定の帳票アーカイブ ZIP</span><span>クリックで拡大</span></div>
-			</div>
-		</div>
+		<figure class="shot shot-hero">
+	<a href="img/bulk-documents-review.webp" data-zoom><img src="img/bulk-documents-review.webp" width="1280" height="1402" alt="帳票の一括発行の確認画面。注文ごとの宛名・日付・合計と、発行できるかどうかが並ぶ" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>11月の領収書を、内容を確かめてから10件まとめて発行する画面（架空の店の見本）</figcaption>
+</figure>
 	</div>
 </section>
 
-<!-- ============================= TRUST STRIP ============================= -->
-<div class="trust-strip">
-	<div class="wrap trust-grid">
-		<div class="trust-item"><b>WordPress.org 公式公開</b><span>無料版は件数・期間制限なし／Live Preview 対応</span></div>
-		<div class="trust-item"><b>無料版は外部通信ゼロ</b><span>銀行明細 CSV も自サイト内のみで処理</span></div>
-		<div class="trust-item"><b>WP 7.2・HPOS・PHP 8.4</b><span>自動試験で毎版確認（WooCommerce 11.2 / 11.3）</span></div>
-		<div class="trust-item"><b>14日間お試し＆14日返金</b><span>カード登録不要・年額未更新でも Pro 機能は継続</span></div>
-	</div>
-</div>
-
-<!-- ======================= 1. 10-SECOND LIVE STUDIO ======================= -->
-<section id="studio" class="paper">
+<section id="worries">
 	<div class="wrap">
-		<div class="sec-head" data-reveal>
-			<span class="kicker">10秒ライブ体験スタジオ（ブラウザ内完結・外部送信なし）</span>
-			<h2>適格請求書・セルフ領収書の動きを、ここで実際に触る</h2>
-			<p class="lead">10% 標準税率と 8% 軽減税率（飲食料品）が混ざる注文で、端数処理・帳票デザイン（見出し下線色・角印・並び順）・購入者セルフ領収書の「初回固定＋再発行（2回目）表示」まで、その場で試せます。</p>
+		<div class="sec-head">
+			<h2>楽になるのは、この4つの場面です</h2>
+			<p class="lead">できないことも、それぞれの近くに書きました。画面写真はすべて版 1.1.0、店と注文は架空です。</p>
+		</div>
+		<nav class="jump" aria-label="場面を選ぶ">
+			<a href="#w-ship">朝の出荷</a><a href="#w-receipt">領収書の依頼</a><a href="#w-bank">振込の確認</a><a href="#w-month">月末の経理</a>
+		</nav>
+
+		<article class="story" id="w-ship">
+			<div class="story-text">
+				<p class="story-when">朝の出荷</p>
+				<h3>送り状ソフトへの打ち直しを減らす</h3>
+				<dl class="ba">
+					<div class="ba-before"><dt>いま</dt><dd>注文を1件ずつ開いて、住所、ふりがな、希望日時、代引額を送り状ソフトに打ち直す。</dd></div>
+					<div class="ba-after"><dt>Pro を使うと</dt><dd>出荷する注文を選んで、送り状 CSV をまとめて書き出す。商品ごとの合計数も出るので、そのまま印刷して棚から集められる。</dd></div>
+				</dl>
+				<div class="cant"><b>できないこと・先に知ってほしいこと</b><ul><li>ヤマト B2 クラウド、佐川 e飛伝III、ゆうプリR、クリックポストの4つの形式です。列は各社の公開資料に合わせていますが、<strong>実際のソフトでの取り込みはまだ確かめていません</strong>。</li><li>送り状番号を WooCommerce に戻す機能や、配送会社と直接つなぐ機能はありません。</li><li>住所や電話番号に不足がある注文は、理由を表示して書き出しを止めます。</li></ul></div>
+			</div>
+			<figure class="shot">
+	<a href="img/shipping-csv-picking.webp" data-zoom><img src="img/shipping-csv-picking.webp" width="1280" height="1531" alt="送り状 CSV とピッキング一覧の画面。出荷する注文と、商品ごとの合計数が並ぶ" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>出荷する注文と、商品ごとの合計数</figcaption>
+</figure>
+		</article>
+
+		<article class="story" id="w-receipt">
+			<div class="story-text">
+				<p class="story-when">日中</p>
+				<h3>領収書の依頼に、毎回返信しなくてよくする</h3>
+				<dl class="ba">
+					<div class="ba-before"><dt>いま</dt><dd>「会社名で領収書をください」というメールのたびに、注文を探して作り、送り返す。</dd></div>
+					<div class="ba-after"><dt>Pro を使うと</dt><dd>会員の購入者が、マイアカウントで宛名と但し書きを入れて自分で発行する。請求書、領収書、納品書は、入金や発送に合わせて自動でも発行できる。</dd></div>
+				</dl>
+				<div class="cant"><b>できないこと・先に知ってほしいこと</b><ul><li>会員登録せずに買った人は、自分では発行できません。</li><li>どちらも最初はオフです。代金引換の領収書は、受け取る前に出ないよう、自動発行の対象から外しています。</li><li>無料版を入れる前の注文と、管理画面で作った注文には、領収書などを発行できません。</li></ul></div>
+			</div>
+			<figure class="shot">
+	<a href="img/self-receipt-archive.webp" data-zoom><img src="img/self-receipt-archive.webp" width="1280" height="1058" alt="セルフ領収書の設定画面。宛名と但し書きの入力、初回発行後の固定、対象外の支払い方法を選べる" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>購入者が自分で発行する領収書の設定</figcaption>
+</figure>
+		</article>
+
+		<article class="story" id="w-bank">
+			<div class="story-text">
+				<p class="story-when">午後</p>
+				<h3>通帳と注文の見比べを減らす</h3>
+				<dl class="ba">
+					<div class="ba-before"><dt>いま</dt><dd>ネットバンキングの明細と注文一覧を並べて、名前と金額を目で探す。入金がない人には、1通ずつメールを書く。</dd></div>
+					<div class="ba-after"><dt>Pro を使うと</dt><dd>明細の CSV を読み込むと、合いそうな注文が候補に出る。確かめて承認した注文だけが入金済みになる。入金がない注文には、決めた日数で催促メールを送れる。</dd></div>
+				</dl>
+				<div class="cant"><b>できないこと・先に知ってほしいこと</b><ul><li>銀行と直接はつながりません。明細の CSV は、自分でダウンロードします。</li><li><strong>実際の銀行のファイルでは、まだ確かめていません</strong>。お使いの銀行の明細は、お試しの間に確かめてください。</li><li>すべての入金を照合できるわけではありません。自動の催促は、最初はオフです。</li></ul></div><p class="story-link"><a href="#bank-sim">この画面の動きを、下で試せます</a></p>
+			</div>
+			<figure class="shot">
+	<a href="img/deposit-matching-candidates.webp" data-zoom><img src="img/deposit-matching-candidates.webp" width="1280" height="1563" alt="入金照合の候補の画面。入金ごとに、合いそうな注文と理由が表示される" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>入金ごとに、合いそうな注文と理由が出る</figcaption>
+</figure>
+		</article>
+
+		<article class="story" id="w-month">
+			<div class="story-text">
+				<p class="story-when">月末</p>
+				<h3>売上の集計と、会計ソフトへの手入力を減らす</h3>
+				<dl class="ba">
+					<div class="ba-before"><dt>いま</dt><dd>税率ごとに売上と返金を集計し、会計ソフトに打ち込み、税理士に送る資料を集める。</dd></div>
+					<div class="ba-after"><dt>Pro を使うと</dt><dd>税率別の売上と返金、確認が必要な点、帳票の一覧、入金待ちの注文を、1つの ZIP で受け取る。仕訳の CSV も書き出せる。</dd></div>
+				</dl>
+				<div class="cant"><b>できないこと・先に知ってほしいこと</b><ul><li>弥生会計（デスクトップ版）、freee 会計、マネーフォワード クラウド会計に向けた形式です。<strong>実際のソフトでの取り込みは、まだ確かめていません</strong>。</li><li>決済手数料と、支払い方法ごとの内訳は入りません。</li><li>勘定科目と税区分は、店と経理の担当者が決めます。</li></ul></div>
+			</div>
+			<figure class="shot">
+	<a href="img/monthly-materials-review.webp" data-zoom><img src="img/monthly-materials-review.webp" width="1280" height="736" alt="月次の売上資料の確認画面。ZIP に入るファイルと、入っていないものの一覧" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>渡す前に、入っているものと入っていないものを確かめる</figcaption>
+</figure>
+		</article>
+	</div>
+</section>
+
+<section id="bank-sim" class="paper">
+	<div class="wrap">
+		<div class="sec-head">
+			<h2>振込の確認を、ここで試す</h2>
+			<p class="lead">名前と金額が合い、ほかに当てはまる注文がない入金は、最初から選んであります。金額が違う入金は選ばず、理由を出します。確かめて、承認を押してみてください。</p>
+			<p class="note">見本のデータで動く、体験用の画面です。入力した内容はどこにも送信しません。</p>
+		</div>
+		<noscript><p class="nojs">この体験には JavaScript が必要です。</p></noscript>
+		<div class="js-only">
+		<div class="bank-shell">
+			<div class="bank-summary">
+				<strong id="bank-summary-text"></strong>
+				<div class="pill-row">
+					<button type="button" class="btn btn-main btn-sm" id="bank-approve-btn">選んだ入金を承認する</button>
+					<button type="button" class="btn btn-sub btn-sm" id="bank-dup-btn">同じ明細をもう一度読み込む</button>
+					<button type="button" class="btn btn-sub btn-xs" id="bank-reset-btn">最初に戻す</button>
+				</div>
+			</div>
+			<div class="bank-rows" id="bank-rows"></div>
+			<pre class="bank-log" id="bank-log" aria-live="polite"></pre>
+
+			<div class="bank-tester">
+				<div class="ctrl-title">名前と金額を変えて試す</div>
+				<div class="bank-tester-grid">
+					<label class="field">振込日（和暦も可）<input type="text" id="bt-date" value="R8.12.05"></label>
+					<label class="field">振込依頼人名<input type="text" id="bt-name" value="ﾔﾏﾀﾞ ﾊﾅｺ"></label>
+					<label class="field">入金額（円）<input type="number" id="bt-amt" value="3300"></label>
+					<button type="button" class="btn btn-main btn-sm" id="bt-run">照合してみる</button>
+				</div>
+				<div class="bank-test-out" id="bt-out" aria-live="polite"></div>
+				<p class="note" style="margin:0">入金待ちの注文（見本）：<code>#42 山田 花子 3,300円</code> ／ <code>#43 佐藤 太郎 5,280円</code> ／ <code>#40 岡田 ミキ 4,400円</code> ／ <code>#44・#45 鈴木 一郎 1,080円と2,484円</code>。<code>ｻﾄｳ ﾀﾛｳ</code>・<code>4840</code>（手数料が引かれた入金）や、<code>ｽｽﾞｷ ｲﾁﾛｳ</code>・<code>3564</code>（2件のまとめ払い）も試せます。</p>
+			</div>
 		</div>
 
-		<div class="studio-shell" id="invoice-studio" data-reveal>
+		</div>
+
+		<h3 class="more-title">ほかの動きも試す</h3>
+		<details class="fold" id="studio"><summary>帳票の見た目と、2回目からの「再発行」表示</summary>
+			<div class="fold-body">
+			<p>軽減税率8%と標準税率10%が混ざった注文で、宛名、ロゴ、印影、並び順を変えられます。「セルフ領収書」を選ぶと、1回目の発行で宛名が固定される様子も見られます。</p>
+			<noscript><p class="nojs">この体験には JavaScript が必要です。</p></noscript><div class="js-only"><div class="studio-shell" id="invoice-studio">
 			<div class="studio-ctrl">
 				<div class="ctrl-box">
-					<div class="ctrl-title">1. 5種類の帳票を切り替える（ギフト金額非表示・返還の安全設計まで）</div>
+					<div class="ctrl-title">1. 帳票の種類</div>
 					<div class="pill-row">
 						<button type="button" class="pill is-active" data-doc-type="invoice">適格請求書</button>
 						<button type="button" class="pill" data-doc-type="self">セルフ領収書</button>
@@ -139,18 +208,18 @@
 				</div>
 
 				<div class="ctrl-box">
-					<div class="ctrl-title">2. 店舗・購入者・端数処理</div>
+					<div class="ctrl-title">2. 店と宛名</div>
 					<div class="field-grid">
 						<label class="field">店舗名（架空の例）<input type="text" id="st-shop" value="サンプル雑貨店"></label>
-						<label class="field">適格請求書登録番号<input type="text" id="st-reg" value="T1234567890123"></label>
+						<label class="field">登録番号（見本）<input type="text" id="st-reg" value="T0000000000000"></label>
 					</div>
 					<div class="field-grid">
-						<label class="field">宛名（セルフ領収書で編集）<input type="text" id="st-buyer" value="見本商事 株式会社"></label>
+						<label class="field">宛名<input type="text" id="st-buyer" value="株式会社サンプル（見本）"></label>
 						<label class="field">但し書き<input type="text" id="st-note" value="お品代として"></label>
 					</div>
 					<label class="field">消費税の端数処理（帳票設定）
 						<select id="st-round">
-							<option value="floor">切り捨て（一般的）</option>
+							<option value="floor">切り捨て</option>
 							<option value="round">四捨五入</option>
 							<option value="ceil">切り上げ</option>
 						</select>
@@ -158,7 +227,7 @@
 				</div>
 
 				<div class="ctrl-box">
-					<div class="ctrl-title">3. 10%・8% 混在カート数量を変更</div>
+					<div class="ctrl-title">3. 数量</div>
 					<div class="item-row"><div><b>煎茶 100g</b><small>税抜 1,000円</small></div><span class="tax-tag t8">軽減 8%</span><input type="number" id="st-qty-tea" min="0" max="99" value="2" aria-label="煎茶の数量"></div>
 					<div class="item-row"><div><b>季節の焼き菓子セット</b><small>税抜 1,500円</small></div><span class="tax-tag t8">軽減 8%</span><input type="number" id="st-qty-sweets" min="0" max="99" value="1" aria-label="焼き菓子セットの数量"></div>
 					<div class="item-row"><div><b>帆布トートバッグ</b><small>税抜 2,400円</small></div><span class="tax-tag t10">標準 10%</span><input type="number" id="st-qty-bag" min="0" max="99" value="1" aria-label="トートバッグの数量"></div>
@@ -166,7 +235,7 @@
 				</div>
 
 				<div class="ctrl-box">
-					<div class="ctrl-title">4. Pro 帳票デザイン設定</div>
+					<div class="ctrl-title">4. 見た目（Pro の帳票デザイン）</div>
 					<div class="field-grid">
 						<label class="field">見出しの下線色<input type="color" id="st-color" value="#1b4978"></label>
 						<label class="field">見出しの位置
@@ -190,45 +259,38 @@
 						<label class="file-btn">印影画像で試す<input type="file" id="st-seal-file" accept="image/png,image/jpeg"></label>
 						<button type="button" class="btn btn-sub btn-xs" id="st-clear-imgs">見本に戻す</button>
 					</div>
-					<span class="note" style="font-size:11.5px;margin:0">※ 選択画像はブラウザ内だけで表示し外部送信しません（Pro本体は 256KiB・4,096px まで対応）。</span>
+					<span class="note" style="font-size:11.5px;margin:0">選んだ画像は、このブラウザーの中だけで使います。どこにも送信しません。</span>
 				</div>
 			</div>
 
 			<div class="doc-stage">
 				<div class="doc-stage-top">
-					<span class="note">入力を変えると右の帳票と実計算 SHA-256 ハッシュが即座に更新されます。</span>
+					<span class="note">入力を変えると、すぐに反映されます。</span>
 					<div class="doc-actions">
-						<button type="button" class="btn btn-sub btn-xs" id="doc-dl-html">体験見本 HTML を保存</button>
-						<button type="button" class="btn btn-sub btn-xs" id="doc-dl-index">索引 CSV（SHA-256付）を保存</button>
+						<button type="button" class="btn btn-sub btn-xs" id="doc-dl-html">見本を保存</button>
+						<button type="button" class="btn btn-sub btn-xs" id="doc-dl-index">索引の見本を保存</button>
 					</div>
 				</div>
 				<div class="doc-paper is-relaxed" id="doc-paper" aria-live="polite"></div>
-				<p class="note">※ 実際のプラグインでは、無料版の「注文の帳票」の検証を通った注文のみ発行し、改ざん検知用の署名・SHA-256 ハッシュ付きで控えを保存します。発行済みの帳票デザインは、後から設定を変えても当時のまま残ります。</p>
+				<p class="note">体験用に簡単にした見本です。実際の帳票は、購入時に記録した税額をもとに、確認を通った注文だけに発行します。発行した帳票の見た目は、あとで設定を変えても変わりません。</p>
 			</div>
 		</div>
-	</div>
-</section>
-
-<!-- ==================== 2. 6-SURFACE LIVE OPS SIMULATOR ==================== -->
-<section id="ops-sim">
-	<div class="wrap">
-		<div class="sec-head" data-reveal>
-			<span class="kicker">日次〜月次 6面連動ライブシミュレーター</span>
-			<h2>1件の注文から、帳票・送り状・催促・仕訳までどう連動するか</h2>
-			<p class="lead">日本の WooCommerce 店舗で毎日起きる4つの場面を選んで、「次の状態へ進める」を押してみてください。<strong>代金引換の領収書誤発行ガード</strong>や、<strong>会計ソフトの 5% 誤取込防止チェック</strong>まで実演します。</p>
-		</div>
-
-		<div class="ops-shell" data-reveal>
+</div></div>
+		</details>
+		<details class="fold" id="ops-sim"><summary>1件の注文が進むと、何が起きるか</summary>
+			<div class="fold-body">
+			<p>銀行振込、カード、代金引換、入金がない注文の4つを選んで、状態を進められます。</p>
+			<noscript><p class="nojs">この体験には JavaScript が必要です。</p></noscript><div class="js-only"><div class="ops-shell">
 			<div class="ops-toolbar">
 				<div class="pill-row" role="group" aria-label="注文シナリオ選択">
 					<button type="button" class="pill is-active" data-ops-scene="bacs">① 銀行振込（入金待ち→完了）</button>
 					<button type="button" class="pill" data-ops-scene="card">② カード決済（10%＋8%混在）</button>
-					<button type="button" class="pill" data-ops-scene="cod">③ 代金引換（領収書ガード実演）</button>
-					<button type="button" class="pill" data-ops-scene="overdue">④ 未入金7日（自動催促＋期限超過）</button>
+					<button type="button" class="pill" data-ops-scene="cod">③ 代金引換</button>
+					<button type="button" class="pill" data-ops-scene="overdue">④ 入金がない注文</button>
 				</div>
 				<div class="ops-action-row">
 					<div class="ops-status-pill" id="ops-status-pill"></div>
-					<button type="button" class="btn btn-amber btn-sm" id="ops-step-btn">注文ステータスを次へ進める →</button>
+					<button type="button" class="btn btn-amber btn-sm" id="ops-step-btn">次の状態へ進める</button>
 				</div>
 			</div>
 
@@ -236,7 +298,7 @@
 				<!-- Card 1: Auto Document -->
 				<div class="ops-card">
 					<div class="ops-card-head">
-						<h3>1. 帳票の自動発行判定</h3>
+						<h3>1. 帳票の自動発行</h3>
 						<span class="ops-badge" id="ops-auto-badge"></span>
 					</div>
 					<p class="note" id="ops-auto-body" style="color:var(--ink);font-size:13.5px"></p>
@@ -246,16 +308,17 @@
 				<div class="ops-card">
 					<div class="ops-card-head">
 						<h3>2. 送り状 CSV・ピッキング</h3>
-						<button type="button" class="btn btn-sub btn-xs" id="ops-dl-csv">見本CSV保存</button>
+						<button type="button" class="btn btn-sub btn-xs" id="ops-dl-csv">見本を保存</button>
 					</div>
 					<div class="pill-row">
-						<button type="button" class="pill is-active" style="padding:4px 9px;font-size:11.5px" data-ops-carrier="yamato">ヤマトB2</button>
-						<button type="button" class="pill" style="padding:4px 9px;font-size:11.5px" data-ops-carrier="sagawa">佐川e飛伝</button>
-						<button type="button" class="pill" style="padding:4px 9px;font-size:11.5px" data-ops-carrier="yupri">ゆうプリR</button>
-						<button type="button" class="pill" style="padding:4px 9px;font-size:11.5px" data-ops-carrier="clickpost">クリックポスト</button>
+						<button type="button" class="pill is-active" data-ops-carrier="yamato">ヤマト</button>
+						<button type="button" class="pill" data-ops-carrier="sagawa">佐川</button>
+						<button type="button" class="pill" data-ops-carrier="yupri">ゆうプリR</button>
+						<button type="button" class="pill" data-ops-carrier="clickpost">クリックポスト</button>
 					</div>
-					<label class="chk-inline" style="font-size:12px"><input type="checkbox" id="ops-formula-guard"> 先頭 <code>=</code> の悪意ある宛名を試す（Excel数式インジェクション無害化）</label>
-					<pre class="ops-code" id="ops-ship-pre"></pre>
+					<label class="chk-inline" style="font-size:12px"><input type="checkbox" id="ops-formula-guard"> 宛名が「=」で始まる場合（表計算ソフトで式として動かないようにします）</label>
+					<pre class="ops-code" id="ops-ship-pre" tabindex="0" aria-label="送り状 CSV の見本"></pre>
+					<p class="note" style="margin:0">主な列だけの見本です。実際のファイルには、もっと多くの列があります。</p>
 					<table class="ops-mini-table">
 						<thead><tr><th>SKU</th><th>商品名（ピッキング合計）</th><th style="text-align:right">数量</th></tr></thead>
 						<tbody id="ops-pick-body"></tbody>
@@ -287,450 +350,257 @@
 						<span class="ops-badge" id="ops-acct-badge"></span>
 					</div>
 					<div class="pill-row">
-						<button type="button" class="pill is-active" style="padding:4px 9px;font-size:11.5px" data-ops-acct="yayoi">弥生会計</button>
-						<button type="button" class="pill" style="padding:4px 9px;font-size:11.5px" data-ops-acct="freee">freee会計</button>
-						<button type="button" class="pill" style="padding:4px 9px;font-size:11.5px" data-ops-acct="mf">MFクラウド</button>
+						<button type="button" class="pill is-active" data-ops-acct="yayoi">弥生会計</button>
+						<button type="button" class="pill" data-ops-acct="freee">freee会計</button>
+						<button type="button" class="pill" data-ops-acct="mf">MFクラウド</button>
 					</div>
-					<label class="chk-inline" style="font-size:12px"><input type="checkbox" id="ops-bad-tax"> 税率のない税区分で出力を試す（5%誤取込ガード実演）</label>
-					<pre class="ops-code" id="ops-acct-pre"></pre>
+					<label class="chk-inline" style="font-size:12px"><input type="checkbox" id="ops-bad-tax"> 税区分に税率を入れ忘れた場合</label>
+					<pre class="ops-code" id="ops-acct-pre" tabindex="0" aria-label="仕訳 CSV の見本"></pre>
 				</div>
 
 				<!-- Card 6: Monthly Materials & Archive -->
 				<div class="ops-card">
 					<div class="ops-card-head">
-						<h3>6. 月次資料＆帳票アーカイブ</h3>
-						<span class="ops-badge ok">ZIP構成プレビュー</span>
+						<h3>6. 月次の売上資料</h3>
+						<span class="ops-badge ok">ZIP の中身</span>
 					</div>
-					<pre class="ops-code" id="ops-arch-pre"></pre>
-					<p class="note" style="margin:0">後から入金された月があれば「以前の月の変化を確認」で差分を検知できます。</p>
+					<pre class="ops-code" id="ops-arch-pre" tabindex="0" aria-label="ZIP の中身の見本"></pre>
+					<p class="note" style="margin:0">あとから入金されて数字が変わった月は、「以前の月の変化を確認」で分かります。</p>
 				</div>
 			</div>
 		</div>
+</div></div>
+		</details>
+	</div>
+</section>
 
-		<!-- Daily to Month-End Workflow Comparison Timeline -->
-		<div style="margin-top:34px" id="workflow-diff" data-reveal>
-			<h3 style="margin-bottom:10px">EC運営の1日＆月末はどう変わるか（手作業 vs 無料版 vs Pro）</h3>
-			<div class="wf-wrap">
-				<table class="wf">
-					<thead>
-						<tr>
-							<th>時間帯・場面</th>
-							<th>手作業のまま</th>
-							<th>無料版（TY 消費税ナビ）</th>
-							<th class="hl-pro">Pro（追加プラグイン）</th>
-						</tr>
-					</thead>
-					<tbody>
-						<tr>
-							<td class="wf-time">09:00<br>朝の出荷</td>
-							<td>注文を1件ずつ開き、ふりがな・配送日時・代引き額を送り状ソフトへ手入力。</td>
-							<td class="wf-free">購入手続きでふりがな・配達希望日時・代引き手数料を自動保存。</td>
-							<td class="wf-pro">4社形式の送り状 CSV を一括出力＋SKU 別ピッキング合計一覧をそのまま印刷。</td>
-						</tr>
-						<tr>
-							<td class="wf-time">日中<br>注文・入金</td>
-							<td>入金ごとに請求書・領収書・納品書を手動作成。「法人名領収書ほしい」へ都度返信。</td>
-							<td class="wf-free">10%・8% 税額を自動記録。注文ごとに確認して5種類の帳票を発行・マイアカウント閲覧。</td>
-							<td class="wf-pro">入金待ち・入金済み・完了で自動発行（代引き領収書は安全ガード）。購入者セルフ領収書で問い合わせ削減。</td>
-						</tr>
-						<tr>
-							<td class="wf-time">15:00<br>振込確認</td>
-							<td>ネットバンキングの明細と注文一覧を目視突合。未入金客へ手動メール＆キャンセル。</td>
-							<td class="wf-free">振込先（支店名・口座種別）のお支払いのご案内を注文ごとに自動保存。</td>
-							<td class="wf-pro">銀行明細 CSV の候補照合（差額警告・和暦・まとめ払い）。未入金は自動催促＋確認チェック付き一括キャンセル。</td>
-						</tr>
-						<tr>
-							<td class="wf-time">月末<br>経理・提出</td>
-							<td>売上・返金を税率別に手集計し会計ソフトへ手入力。控えも手作業でフォルダ整理。</td>
-							<td class="wf-free">税率・区分別の月別売上と返金を CSV 出力。毎週の注文監査も自動実行。</td>
-							<td class="wf-pro">弥生・freee・MF 向け仕訳 CSV（5%誤取込ガード）＋月次資料 ZIP＋SHA-256 索引付き帳票アーカイブ ZIP。</td>
-						</tr>
-					</tbody>
+<section id="fit-diag">
+	<div class="wrap">
+		<div class="sec-head">
+			<h2>うちの店に合う？</h2>
+			<p class="lead">いまの店に近いものを選んでください。無料版で足りる場合は、そうお伝えします。選んだ内容は、このブラウザーの外に出ません。</p>
+		</div>
+		<noscript><p class="nojs">JavaScript が使えない場合の目安：帳票を1件ずつ確認して発行し、送り状や会計の入力もいまのままで困っていないなら、無料版で足ります。前の4つの場面のうち、毎週のように手間を感じるものがあれば、Pro のお試しで確かめてください。</p></noscript>
+		<div class="fd-shell js-only">
+			<form id="fit-form">
+				<fieldset><legend>店の仕組み</legend><div class="opt-row"><label class="opt"><input type="radio" name="cart" value="woo" checked><span>WooCommerce</span></label><label class="opt"><input type="radio" name="cart" value="other"><span>Welcart など</span></label></div></fieldset>
+				<fieldset><legend>1か月の注文</legend><div class="opt-row"><label class="opt"><input type="radio" name="orders" value="s" checked><span>30件まで</span></label><label class="opt"><input type="radio" name="orders" value="m"><span>31〜200件</span></label><label class="opt"><input type="radio" name="orders" value="l"><span>201件以上</span></label></div></fieldset>
+				<fieldset><legend>使っている支払い方法</legend><div class="opt-row"><label class="opt"><input type="checkbox" name="card"><span>カードなど</span></label><label class="opt"><input type="checkbox" name="bank"><span>銀行振込・郵便振替</span></label><label class="opt"><input type="checkbox" name="cod"><span>代金引換</span></label></div></fieldset>
+				<fieldset><legend>送り状</legend><div class="opt-row"><label class="opt"><input type="radio" name="ship" value="ok" checked><span>いまのやり方で困っていない</span></label><label class="opt"><input type="radio" name="ship" value="hand"><span>ソフトに打ち直している</span></label></div></fieldset>
+				<fieldset><legend>領収書の依頼</legend><div class="opt-row"><label class="opt"><input type="radio" name="receipt" value="few" checked><span>ほとんどない</span></label><label class="opt"><input type="radio" name="receipt" value="often"><span>よく来る</span></label></div></fieldset>
+				<fieldset><legend>請求書・納品書など</legend><div class="opt-row"><label class="opt"><input type="radio" name="doc" value="no" checked><span>必要なときだけ作る</span></label><label class="opt"><input type="radio" name="doc" value="yes"><span>毎回のように作る</span></label></div></fieldset>
+				<fieldset><legend>月末の会計</legend><div class="opt-row"><label class="opt"><input type="radio" name="acct" value="ok" checked><span>いまのやり方で困っていない</span></label><label class="opt"><input type="radio" name="acct" value="csv"><span>手入力を減らしたい</span></label></div></fieldset>
+				<fieldset><legend>店のサイトの数</legend><div class="opt-row"><label class="opt"><input type="radio" name="sites" value="1" checked><span>1つ</span></label><label class="opt"><input type="radio" name="sites" value="5"><span>2〜5</span></label><label class="opt"><input type="radio" name="sites" value="u"><span>6以上</span></label></div></fieldset>
+			</form>
+			<div class="fd-result" aria-live="polite">
+				<h3 id="fd-title">無料版で足ります</h3>
+				<p id="fd-desc" style="margin:0">税額の記録、5種類の帳票、月別の売上集計は、無料版にそろっています。件数や期間の制限もありません。Pro はいまは要りません。</p>
+				<ul id="fd-list"></ul>
+				<a class="btn btn-main" id="fd-cta" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/">無料版を見る</a>
+			</div>
+		</div>
+
+		<div class="time-box" id="time-calc">
+			<h3>いま、月にどれくらいかかっている？</h3>
+			<p>件数と、1件にかかる分数を入れてください。どれだけ減るかは店によって違うので、ここでは計算しません。お試しの間に、同じ作業を計って比べてください。</p>
+			<noscript><p class="nojs">計算の式：作業ごとの「1か月の件数 × 1件あたりの分数」を足して、60で割ると、月の時間になります。</p></noscript>
+			<form id="time-form" class="js-only">
+				<table class="time-table">
+					<thead><tr><th scope="col">作業</th><th scope="col">1か月</th><th scope="col">1件あたり</th><th scope="col">小計</th></tr></thead>
+					<tbody><tr data-time-row><th scope="row">送り状の入力</th><td><input type="number" inputmode="numeric" min="0" max="99999" placeholder="0" aria-label="送り状の入力：1か月の件数"> 件</td><td><input type="number" inputmode="decimal" min="0" max="999" step="0.5" placeholder="0" aria-label="送り状の入力：1件あたりの分数"> 分</td><td><output>0分</output></td></tr><tr data-time-row><th scope="row">領収書などの作成</th><td><input type="number" inputmode="numeric" min="0" max="99999" placeholder="0" aria-label="領収書などの作成：1か月の件数"> 件</td><td><input type="number" inputmode="decimal" min="0" max="999" step="0.5" placeholder="0" aria-label="領収書などの作成：1件あたりの分数"> 分</td><td><output>0分</output></td></tr><tr data-time-row><th scope="row">振込の確認と連絡</th><td><input type="number" inputmode="numeric" min="0" max="99999" placeholder="0" aria-label="振込の確認と連絡：1か月の件数"> 件</td><td><input type="number" inputmode="decimal" min="0" max="999" step="0.5" placeholder="0" aria-label="振込の確認と連絡：1件あたりの分数"> 分</td><td><output>0分</output></td></tr><tr data-time-row><th scope="row">売上の集計と会計の入力</th><td><input type="number" inputmode="numeric" min="0" max="99999" placeholder="0" aria-label="売上の集計と会計の入力：1か月の件数"> 件</td><td><input type="number" inputmode="decimal" min="0" max="999" step="0.5" placeholder="0" aria-label="売上の集計と会計の入力：1件あたりの分数"> 分</td><td><output>0分</output></td></tr></tbody>
 				</table>
-			</div>
+				<p class="time-total" aria-live="polite">合計 <strong id="time-out">0分</strong> / 月</p>
+				<p class="note" id="time-note"></p>
+			</form>
 		</div>
 	</div>
 </section>
 
-<!-- ============== 3. INTERACTIVE BANK DEPOSIT MATCHING PLAYGROUND ============== -->
-<section id="bank-sim" class="paper">
+<!-- CHECKOUT CONFIG: Product 47471 / Plan 83558 / Annual $39-$79-$149 / Lifetime $79-$159-$299 / language=ja_JP -->
+<section id="price" class="paper">
 	<div class="wrap">
-		<div class="sec-head" data-reveal>
-			<span class="kicker">銀行明細 CSV 入金照合プレイグラウンド</span>
-			<h2>手数料差引・令和の和暦・複数注文まとめ払いまで、承認前に目で確認</h2>
-			<p class="lead">「名前と金額が完全一致（候補1件）」だけを初期選択し、<strong>振込手数料が引かれた差額入金は初期選択しません</strong>。さらに同じ入金の二重承認ブロックと、承認後の取り消しまでここで試せます。</p>
+		<div class="sec-head">
+			<h2>価格</h2>
+			<p class="lead">どのプランも、使える機能は同じです。違うのは、Pro を入れられるサイトの数だけです。</p>
 		</div>
 
-		<div class="bank-shell" data-reveal>
-			<div class="bank-summary">
-				<strong id="bank-summary-text"></strong>
-				<div class="pill-row">
-					<button type="button" class="btn btn-main btn-sm" id="bank-approve-btn">選択した入金を承認する</button>
-					<button type="button" class="btn btn-sub btn-sm" id="bank-dup-btn">同じ明細を2回読み込む（二重承認防止テスト）</button>
-					<button type="button" class="btn btn-sub btn-xs" id="bank-reset-btn">リセット</button>
+		<div class="trial-banner" id="try">
+			<div>
+				<h3>14日間、無料で試せます</h3>
+				<p>カードの登録は要りません。14日が過ぎると Pro の操作が止まるだけで、料金はかかりません。発行した帳票と設定は残ります。</p>
+				<p class="note">先に、<a href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/">無料版の TY 消費税ナビ</a>と WooCommerce を入れて有効にしてください。</p>
+			</div>
+			<a class="btn btn-amber btn-lg" data-checkout="trial" href="https://checkout.freemius.com/plugin/47471/plan/83558/?trial=free&amp;language=ja_JP">14日間 無料で試す</a>
+		</div>
+
+		<div class="plans">
+			<div class="plan pop">
+				<h3>1サイト</h3>
+				<div class="who">店のサイトが1つの方</div>
+				<div class="price-row"><div>年額<span class="y">1年ごとの支払い</span></div><div><b>$39</b><span class="y">約5,900円</span></div></div>
+				<!-- LIFETIME:START -->
+				<div class="price-row"><div>買い切り<span class="y">一度だけの支払い</span></div><div><b>$79</b><span class="y">約11,900円</span></div></div>
+				<!-- LIFETIME:END -->
+				<div class="btns">
+					<a class="btn btn-main" data-checkout="annual-1" href="https://checkout.freemius.com/plugin/47471/plan/83558/?licenses=1&amp;billing_cycle=annual&amp;language=ja_JP" aria-label="1サイトを年額で購入（$39）">年額で購入（$39）</a>
+					<!-- LIFETIME:START -->
+					<a class="btn btn-sub" data-checkout="lifetime-1" href="https://checkout.freemius.com/plugin/47471/plan/83558/?licenses=1&amp;billing_cycle=lifetime&amp;language=ja_JP" aria-label="1サイトを買い切りで購入（$79）">買い切りで購入（$79）</a>
+					<!-- LIFETIME:END -->
 				</div>
 			</div>
-			<div class="bank-rows" id="bank-rows"></div>
-			<pre class="bank-log" id="bank-log" aria-live="polite"></pre>
-
-			<div class="bank-tester">
-				<div class="ctrl-title">照合アルゴリズムを自分の入力で試す（和暦・半角カナ・名前途中切れ・手数料差額・まとめ払い）</div>
-				<div class="bank-tester-grid">
-					<label class="field">振込日（西暦 または R8.12.05）<input type="text" id="bt-date" value="R8.12.05"></label>
-					<label class="field">振込依頼人名（半角カナ・途中切れ可）<input type="text" id="bt-name" value="ﾔﾏﾀﾞ ﾊﾅ"></label>
-					<label class="field">入金額（円）<input type="number" id="bt-amt" value="3300"></label>
-					<button type="button" class="btn btn-main btn-sm" id="bt-run">照合テスト実行</button>
+			<div class="plan">
+				<h3>5サイト</h3>
+				<div class="who">店のサイトが複数ある方</div>
+				<div class="price-row"><div>年額<span class="y">1年ごとの支払い</span></div><div><b>$79</b><span class="y">約11,900円</span></div></div>
+				<!-- LIFETIME:START -->
+				<div class="price-row"><div>買い切り<span class="y">一度だけの支払い</span></div><div><b>$159</b><span class="y">約23,900円</span></div></div>
+				<!-- LIFETIME:END -->
+				<div class="btns">
+					<a class="btn btn-main" data-checkout="annual-5" href="https://checkout.freemius.com/plugin/47471/plan/83558/?licenses=5&amp;billing_cycle=annual&amp;language=ja_JP" aria-label="5サイトを年額で購入（$79）">年額で購入（$79）</a>
+					<!-- LIFETIME:START -->
+					<a class="btn btn-sub" data-checkout="lifetime-5" href="https://checkout.freemius.com/plugin/47471/plan/83558/?licenses=5&amp;billing_cycle=lifetime&amp;language=ja_JP" aria-label="5サイトを買い切りで購入（$159）">買い切りで購入（$159）</a>
+					<!-- LIFETIME:END -->
 				</div>
-				<div class="bank-test-out" id="bt-out" aria-live="polite"></div>
-				<p class="note" style="margin:0">※ 試験用の保留中注文：<code>#42 山田 花子 3,300円</code> ／ <code>#43 佐藤 太郎 5,280円</code> ／ <code>#40 岡田 ミキ 4,400円</code> ／ <code>#44+45 鈴木 一郎 1,080円+2,484円=3,564円</code>。たとえば <code>ｻﾄｳ ﾀﾛｳ</code>・<code>4840</code>（手数料差引）や <code>ｽｽﾞｷ ｲﾁﾛｳ</code>・<code>3564</code>（まとめ払い）を試してみてください。</p>
+			</div>
+			<div class="plan">
+				<h3>サイト数無制限</h3>
+				<div class="who">お客様の店を制作・運用する方</div>
+				<div class="price-row"><div>年額<span class="y">1年ごとの支払い</span></div><div><b>$149</b><span class="y">約22,400円</span></div></div>
+				<!-- LIFETIME:START -->
+				<div class="price-row"><div>買い切り<span class="y">一度だけの支払い</span></div><div><b>$299</b><span class="y">約44,900円</span></div></div>
+				<!-- LIFETIME:END -->
+				<div class="btns">
+					<a class="btn btn-main" data-checkout="annual-unlimited" href="https://checkout.freemius.com/plugin/47471/plan/83558/?licenses=unlimited&amp;billing_cycle=annual&amp;language=ja_JP" aria-label="サイト数無制限を年額で購入（$149）">年額で購入（$149）</a>
+					<!-- LIFETIME:START -->
+					<a class="btn btn-sub" data-checkout="lifetime-unlimited" href="https://checkout.freemius.com/plugin/47471/plan/83558/?licenses=unlimited&amp;billing_cycle=lifetime&amp;language=ja_JP" aria-label="サイト数無制限を買い切りで購入（$299）">買い切りで購入（$299）</a>
+					<!-- LIFETIME:END -->
+				</div>
 			</div>
 		</div>
+		<ul class="price-notes">
+			<li>支払いは米ドルです。円は1ドル＝150円で計算し、100円単位に切り上げた目安で、実際の請求額はカード会社のレートで決まります。1サイトの年額は、1か月あたり約490円です。</li>
+			<li><b>年額</b>は、止めるまで1年ごとに更新され、料金がかかります。更新を止めたあとも、入れてある版の機能は使えます。</li>
+			<!-- LIFETIME:START -->
+			<li><b>買い切り</b>は、支払いが一度だけです。その後の新しい版とサポートに、追加の料金はかかりません。</li>
+			<!-- LIFETIME:END -->
+			<li>購入から14日以内なら、理由を問わず全額返金します。<a href="https://docs.google.com/forms/d/e/1FAIpQLSfSLP8WiMXe-OllE_s7lrEUvJwfhodS5lD_4Aneo2oqyHm_vw/viewform">お問い合わせフォーム</a>からご連絡ください。</li>
+		</ul>
 	</div>
 </section>
 
-<!-- ===================== 4. PRO 10 MODULES (BENTO GRID) ===================== -->
-<section id="pro">
+<section id="trust">
 	<div class="wrap">
-		<div class="sec-head" data-reveal>
-			<span class="kicker">Pro で増える 10 の業務モジュール</span>
-			<h2>すべての機能に「何をして、何をしないか」を明記しています</h2>
-			<p class="lead">自動発行・自動催促・セルフ領収書はすべて初期状態オフ。店舗がオンにした場面、または内容を一覧で確認して承認した操作だけが動きます。各画面写真はクリックで拡大できます。</p>
+		<div class="sec-head">
+			<h2>買う前に知っておいてほしいこと</h2>
 		</div>
 
-		<div class="bento">
-			<!-- 1. Auto documents -->
-			<article class="bento-card span-7" id="auto" data-reveal>
-				<span class="bento-num">PRO 01 ／ 帳票の自動発行</span>
-				<h3>1. 帳票の自動発行</h3>
-				<p class="bento-problem">入金を確かめるたびに、注文を開いて請求書や領収書を1件ずつ発行している。</p>
-				<ul>
-					<li><strong>入金待ち（銀行振込・郵便振替）</strong>：振込先入りの適格請求書を自動発行</li>
-					<li><strong>入金済み</strong>：適格請求書（振込先を外した再発行にも対応）と領収書を自動発行</li>
-					<li><strong>完了</strong>：納品書を自動発行。取引年月日は注文日・発行日から選択可能</li>
-					<li>無料拡張「TY Tax JP PDF Mail」併用で、適格請求書を完了メールに PDF 添付</li>
-				</ul>
-				<details class="limits-fold">
-					<summary>しないこと・知っておいてほしいこと（7点）</summary>
-					<ul>
-						<li>初期状態はオフ。オンにするには確認画面を通さない旨と店舗責任への同意チェックが必要です。</li>
-						<li>確認に通らない注文は発行せず、理由を一覧と注文メモに残します。修正後「もう一度試す」で発行可能。</li>
-						<li>代金引換など後払い決済の注文には領収書を自動発行しません（初期値＝代金引換）。</li>
-						<li>適格返還請求書は自動発行しません。返金時は「注文の帳票」画面から発行してください。</li>
-						<li>対象は自動発行オン後にステータスが変わった注文、かつ購入時に消費税区分が記録された注文です。</li>
-						<li>取引年月日に注文日・発行日のどちらを使うかは店舗（税理士）で判断してください。</li>
-					</ul>
-				</details>
-				<figure class="bento-shot">
-					<img src="img/auto-documents-settings.webp" width="1280" height="1368" alt="帳票の自動発行の設定と、発行できなかった注文の一覧" data-zoom loading="lazy" decoding="async">
-					<figcaption>発行する場面の設定と、発行できなかった注文の一覧（見本・架空の店舗）</figcaption>
-				</figure>
-			</article>
+		<h3 id="after">期限が切れたら、やめたら、どうなる？</h3>
+		<div class="table-wrap" tabindex="0" role="region" aria-label="期限が切れたときと、やめたときの違い">
+			<table class="cmp keep">
+				<thead><tr><th scope="col">場面</th><th scope="col">Pro の機能</th><th scope="col">新しい版・サポート</th><th scope="col">帳票と設定</th></tr></thead>
+				<tbody>
+					<tr><th scope="row">年額の期間が終わった</th><td data-l="Pro の機能"><b>そのまま使える</b></td><td data-l="新しい版・サポート">止まる</td><td data-l="帳票と設定">残る</td></tr>
+					<tr><th scope="row">お試しが終わった</th><td data-l="Pro の機能">止まる</td><td data-l="新しい版・サポート">止まる</td><td data-l="帳票と設定">残る</td></tr>
+					<tr><th scope="row">返金・解約した</th><td data-l="Pro の機能">止まる</td><td data-l="新しい版・サポート">止まる</td><td data-l="帳票と設定">残る</td></tr>
+					<tr><th scope="row">サイトのアドレス変更・複製・復元をした</th><td data-l="Pro の機能">ライセンスが有効でなければ止まる</td><td data-l="新しい版・サポート">ライセンスが有効なら受けられる</td><td data-l="帳票と設定">残る</td></tr>
+				</tbody>
+			</table>
+		</div>
+		<p class="note">「年額の期間が終わった」は、更新を止めて期間の終わりを迎えた場合です。Pro が止まっても、無料版の機能は使えます。止まっている間に自動発行されなかった注文は控えておき、有効になると「帳票の一括発行」で確認できます。</p>
+		<details class="fold"><summary>機能が止まったときの画面を見る</summary><div class="fold-body"><figure class="shot">
+	<a href="img/license-paused.webp" data-zoom><img src="img/license-paused.webp" width="1280" height="481" alt="ライセンスが有効でない間の案内。止まることと、残るものが書いてある" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>それぞれの画面に、止まることと残るものを表示します</figcaption>
+</figure></div></details>
 
-			<!-- 2. Bulk documents -->
-			<article class="bento-card span-5" id="bulk" data-reveal>
-				<span class="bento-num">PRO 02 ／ 帳票の一括発行</span>
-				<h3>2. 帳票の一括発行</h3>
-				<p class="bento-problem">月末やセール後に、たまった注文の帳票を1件ずつ開いて発行している。</p>
-				<ul>
-					<li>適格請求書・領収書・納品書・ギフト納品書を、期間と注文ステータスで抽出</li>
-					<li>「控えが未発行の注文だけ」を初期選択。確認一覧で確かめてからログイン中スタッフ名義で一括発行</li>
+		<div class="howto" id="flow">
+			<div>
+				<h3>申し込みの画面は、日本語で開きます</h3>
+				<p>販売代行の Freemius（米国）の画面です。2026年12月24日に、お試し・年額・買い切りの画面が日本語で開くことを確かめました。</p>
+				<ol class="steps">
+					<li><b>メールアドレス・名・姓</b>を入れます。お試しでは、カードの欄は出ません。</li>
+					<li>お知らせメールを受け取るかどうかを選び、<b>「トライアルを開始」</b>を押します。購入では、カードか PayPal の情報を入れて「注文を確認」を押します。</li>
+					<li>Pro の ZIP を受け取り、WordPress の「プラグイン」からアップロードして有効にします。</li>
+					<li>「TY 消費税ナビ → Pro のライセンス」に、ライセンスキーを入れます。</li>
+				</ol>
+				<ul class="price-notes">
+					<li>日本語の表示は Freemius の試験提供（ベータ）です。言葉や並びが変わることがあります。英語で出たら、画面の下の言語欄で「日本語」を選んでください。</li>
+					<li><strong>使用許諾（EULA）、利用規約、プライバシーポリシーは英語です。</strong>同意する前にお読みください。</li>
+					<li>分からないところは、申し込む前に<a href="https://docs.google.com/forms/d/e/1FAIpQLSfSLP8WiMXe-OllE_s7lrEUvJwfhodS5lD_4Aneo2oqyHm_vw/viewform">日本語でお問い合わせ</a>ください。</li>
 				</ul>
-				<details class="limits-fold">
-					<summary>しないこと・知っておいてほしいこと（5点）</summary>
-					<ul>
-						<li>1回最大100件、注文日期間は日本時間で366日以内。確認後に注文が変わった分は見送ります。</li>
-						<li>代金引換などの後払い領収書は、代金受取を確認して「含める」にチェックしたときだけ発行します。</li>
-						<li>無料版導入前の注文・管理画面手動作成の注文・適格返還請求書は対象外です。</li>
-					</ul>
-				</details>
-				<figure class="bento-shot">
-					<img src="img/bulk-documents-review.webp" width="1280" height="1312" alt="帳票の一括発行の確認画面" data-zoom loading="lazy" decoding="async">
-					<figcaption>発行前の確認一覧（見本・架空の注文）</figcaption>
-				</figure>
-			</article>
-
-			<!-- 3. Shipping CSV -->
-			<article class="bento-card span-6" id="shipping" data-reveal>
-				<span class="bento-num">PRO 03 ／ 朝の出荷業務</span>
-				<h3>3. 送り状 CSV・ピッキング一覧</h3>
-				<p class="bento-problem">毎朝、ふりがな・配達希望日時・代引き額を送り状ソフトへ手入力している。</p>
-				<ul>
-					<li><strong>4形式対応</strong>：ヤマト運輸 B2 クラウド（発払い・コレクト自動切替／時間帯コード変換）、佐川急便 e飛伝III、日本郵便 ゆうプリR、クリックポスト</li>
-					<li>Shift-JIS／UTF-8（BOM付き）切替。SKU 別の「ピッキング合計一覧」をその場で印刷可能</li>
-				</ul>
-				<details class="limits-fold">
-					<summary>しないこと・知っておいてほしいこと（3点）</summary>
-					<ul>
-						<li>各社公開の列構成に沿っていますが、各社ソフトでの実際の取り込みは未確認です。本番前に少数件でテストしてください。</li>
-						<li>配送会社 API との自動連携（送り状番号の自動取得）は行いません。CSV 書き出しまでを担います。</li>
-						<li>各注文への出力日時記録はチェックボックスで選択できます。</li>
-					</ul>
-				</details>
-				<figure class="bento-shot">
-					<img src="img/shipping-csv-picking.webp" width="1280" height="920" alt="送り状 CSV とピッキング一覧の画面" data-zoom loading="lazy" decoding="async">
-					<figcaption>「送り状 CSV・ピッキング一覧」画面（見本・架空の注文）</figcaption>
-				</figure>
-			</article>
-
-			<!-- 4. Unpaid reminders -->
-			<article class="bento-card span-6" id="reminders" data-reveal>
-				<span class="bento-num">PRO 04 ／ 未入金フォロー</span>
-				<h3>4. 未入金催促・期限管理</h3>
-				<p class="bento-problem">銀行振込や郵便振替の未入金注文に手で催促し、期限切れを1件ずつキャンセルしている。</p>
-				<ul>
-					<li>経過日数（日本時間）に応じて1回目・2回目の入金催促メールを毎日自動送信</li>
-					<li>注文ごとの振込先・支店名・口座種別（<code>{payment_instructions}</code>）を自動差込、テスト送信可</li>
-					<li>期限超過注文を一覧表示し、<strong>確認チェック付き一括キャンセル</strong>（WooCommerce 在庫戻し連動）</li>
-				</ul>
-				<details class="limits-fold">
-					<summary>しないこと・知っておいてほしいこと（3点）</summary>
-					<ul>
-						<li>自動催促は初期状態オフ。店舗が日数と文面を確認してオンにしたときだけ動きます。</li>
-						<li>担当者の確認なしでの自動キャンセルは行いません。一括キャンセルには確認チェックが必須です。</li>
-						<li>入金日が記録済みの注文や対象外決済には送信しません。</li>
-					</ul>
-				</details>
-				<figure class="bento-shot">
-					<img src="img/unpaid-reminders.webp" width="1280" height="920" alt="未入金催促と期限管理の画面" data-zoom loading="lazy" decoding="async">
-					<figcaption>「未入金催促・期限管理」画面（見本・架空の注文）</figcaption>
-				</figure>
-			</article>
-
-			<!-- 5. Self-receipt & archive -->
-			<article class="bento-card span-6" id="self-receipt" data-reveal>
-				<span class="bento-num">PRO 05 ／ 領収書問い合わせ削減＆控え整理</span>
-				<h3>5. 購入者セルフ領収書・帳票アーカイブ ZIP</h3>
-				<p class="bento-problem">「法人名と但し書きを変えて領収書を出してほしい」の個別対応と控え整理に時間を取られる。</p>
-				<ul>
-					<li>ログイン中の購入者がマイアカウントから任意の宛名・但し書きで領収書をセルフ発行</li>
-					<li><strong>初回発行後に宛名・但し書きを固定</strong>し、2回目以降は自動で「再発行（2回目）」表示（二重発行抑止）</li>
-					<li>期間指定で署名検証済みの全発行済み帳票 HTML 控え＋検索用索引 CSV（SHA-256 付）を1つの ZIP で出力</li>
-				</ul>
-				<details class="limits-fold">
-					<summary>しないこと・知っておいてほしいこと（3点）</summary>
-					<ul>
-						<li>初期状態はオフ。代金引換など後払い決済は初期値で対象外に設定されています。</li>
-						<li>対象はログイン中購入者の入金済み注文のみ（非会員購入者には非表示）。</li>
-						<li>アーカイブ ZIP は整理補助です。電子帳簿保存法等の法令要件は税理士にご確認ください。</li>
-					</ul>
-				</details>
-				<figure class="bento-shot">
-					<img src="img/self-receipt-archive.webp" width="1280" height="900" alt="セルフ領収書と帳票アーカイブの画面" data-zoom loading="lazy" decoding="async">
-					<figcaption>「セルフ領収書・帳票アーカイブ」画面（見本・架空の店舗）</figcaption>
-				</figure>
-			</article>
-
-			<!-- 6. Accounting Journals -->
-			<article class="bento-card span-6" id="journal" data-reveal>
-				<span class="bento-num">PRO 06 ／ 月末の経理省力化</span>
-				<h3>6. 会計ソフト用の仕訳 CSV</h3>
-				<p class="bento-problem">毎月、WooCommerce の売上と返金を会計ソフトへ手で転記している。</p>
-				<ul>
-					<li><strong>弥生会計（デスクトップ版 25項目形式）</strong>、<strong>freee 会計</strong>、<strong>マネーフォワード クラウド会計（弥生形式）</strong>に対応</li>
-					<li>勘定科目・税区分をソフト別に保存し翌月は自動入力。freee の伝票番号も前回の続きから自動連番</li>
-					<li>税率を含まない税区分を選んだ場合は出力を自動停止（弥生・freee の 5% 誤取込を防止）</li>
-				</ul>
-				<details class="limits-fold">
-					<summary>しないこと・知っておいてほしいこと（3点）</summary>
-					<ul>
-						<li>各社ソフトでの実機取り込みは未確認です。最初の月は少ない件数で取り込み結果をご確認ください。</li>
-						<li>消費税区分未記録の明細・外貨注文・内訳不明の返金・金額不一致がある月は作成しません。</li>
-						<li>弥生会計は同一ファイルの2回取り込みで重複登録されるため、1ファイル1回のみ取り込んでください。</li>
-					</ul>
-				</details>
-				<figure class="bento-shot">
-					<img src="img/accounting-journals.webp" width="1280" height="1457" alt="会計ソフト用の仕訳の画面" data-zoom loading="lazy" decoding="async">
-					<figcaption>「会計ソフト用の仕訳」画面（見本・架空の店舗）</figcaption>
-				</figure>
-			</article>
-
-			<!-- 7. Monthly Materials -->
-			<article class="bento-card span-6" id="monthly" data-reveal>
-				<span class="bento-num">PRO 07 ／ 税理士・記帳担当への提出</span>
-				<h3>7. 月次の売上資料 ZIP</h3>
-				<p class="bento-problem">記帳を頼んでいる人に、毎月の数字と帳票一覧をまとめ直して渡している。</p>
-				<ul>
-					<li>日本時間の1か月を選び、税率別売上と返金・確認が必要な点・発行済み帳票一覧・入金待ち注文を1つの ZIP に集約</li>
-					<li>任意で帳票控え（500件まで）や仕訳 CSV も同梱。渡した後に数字が変わった月を検知する「以前の月の変化を確認」付き</li>
-				</ul>
-				<details class="limits-fold">
-					<summary>しないこと・知っておいてほしいこと（4点）</summary>
-					<ul>
-						<li>決済サービス手数料・支払い方法別内訳は入りません。帳票控えは個人情報を含むため初期状態では同梱しません。</li>
-						<li>店舗の帳簿の代わりにはならず、税理士が求める資料がすべてそろうわけではありません。</li>
-						<li>ZIP 生成には PHP の <code>ZipArchive</code> 拡張が必要です（使えない環境は個別ダウンロード可）。</li>
-					</ul>
-				</details>
-				<figure class="bento-shot">
-					<img src="img/monthly-materials-review.webp" width="1280" height="1962" alt="月次の売上資料の確認画面" data-zoom loading="lazy" decoding="async">
-					<figcaption>ダウンロード前の確認画面（見本・架空の店舗）</figcaption>
-				</figure>
-			</article>
-
-			<!-- 8. Bank Matching -->
-			<article class="bento-card span-6" id="bank" data-reveal>
-				<span class="bento-num">PRO 08 ／ 銀行振込の消込</span>
-				<h3>8. 銀行明細の入金照合</h3>
-				<p class="bento-problem">ネットバンキングの入出金明細と WooCommerce の注文一覧を目視で見比べている。</p>
-				<ul>
-					<li>UTF-8 / Shift_JIS の明細 CSV（2MB・5,000行まで）を読込。注文番号・金額・依頼人名とふりがなを照合</li>
-					<li><strong>まとめ払い（新しい注文6件まで）</strong>、<strong>振込手数料差引の差額候補</strong>、銀行による名前途中切れ、令和和暦日付にも対応</li>
-					<li>承認した注文だけを入金済みにし、条件を満たせば取り消しも可能。二重承認をブロック</li>
-				</ul>
-				<details class="limits-fold">
-					<summary>しないこと・知っておいてほしいこと（5点）</summary>
-					<ul>
-						<li>自動では入金済みにしません。初期選択は完全一致かつ候補1件のみの場合に限ります。</li>
-						<li>実際の銀行 CSV での動作確認は未実施です。列割り当ては保存でき、お試し期間中に実明細で確認できます。</li>
-						<li>明細ファイルは外部へ送信せず、残高や出金は残しません。作業用下書きも最長1時間で自動削除します。</li>
-					</ul>
-				</details>
-				<figure class="bento-shot">
-					<img src="img/deposit-matching-candidates.webp" width="1280" height="1411" alt="入金照合の候補の画面" data-zoom loading="lazy" decoding="async">
-					<figcaption>入金と注文の候補表示（見本・架空の明細と注文）</figcaption>
-				</figure>
-			</article>
-
-			<!-- 9. Document Design -->
-			<article class="bento-card span-5" id="design" data-reveal>
-				<span class="bento-num">PRO 09 ／ ブランド統一</span>
-				<h3>9. 帳票デザイン</h3>
-				<p class="bento-problem">適格請求書や領収書に、お店のロゴや角印の印影を入れたい。</p>
-				<ul>
-					<li>ロゴ・印影（PNG/JPEG）・見出しの位置と下線色・表の行余白・明細と合計の順序を設定</li>
-					<li>発行済みの帳票は発行当時のデザインのまま保存され、後から変わりません</li>
-				</ul>
-				<figure class="bento-shot">
-					<img src="img/document-design.webp" width="1280" height="1315" alt="帳票デザインの設定と見本の帳票" data-zoom loading="lazy" decoding="async">
-					<figcaption>帳票デザイン設定（見本・架空の店舗とロゴ）</figcaption>
-				</figure>
-			</article>
-
-			<!-- 10. Multi-store & WP-CLI -->
-			<article class="bento-card span-7" id="stores" data-reveal>
-				<span class="bento-num">PRO 10 ／ 複数店舗・制作会社向け</span>
-				<h3>10. 複数店舗の道具・WP-CLI</h3>
-				<p class="bento-problem">店舗が複数あり、税率変更や価格改定のときに全店の価格と税率表をそろえたい。</p>
-				<ul>
-					<li><strong>複数店舗の価格管理</strong>：SKU ごとに標準価格・消費税区分の変更をプレビュー→承認→予約→復元・照合</li>
-					<li><strong>複数店舗の税率表</strong>：WooCommerce 10列税率 CSV を比較し、新しい行の追加だけを承認・取消可能</li>
-					<li><strong>店舗の状況レポート＆WP-CLI</strong>：各店舗の版・法令パック・予約件数・最終監査を取得。価格変更・監査を CLI 実行</li>
-					<li><strong>接続される側の店舗は無料版だけで動作</strong>（Pro ライセンスは管理元サイト分のみ必要）</li>
-				</ul>
-				<div class="topo-box" aria-label="複数店舗接続の構成図">
-					<div class="topo-node"><b>管理元サイト（Pro 1ライセンス）</b>価格・税率表プレビュー／一括予約／状況レポート／WP-CLI</div>
-					<div class="topo-arrow">── HTTPS ──▶<br><small>アプリパスワード</small></div>
-					<div class="topo-satellites">
-						<div class="topo-sat"><span>本店サイト（WooCommerce）</span><em>無料版のみでOK</em></div>
-						<div class="topo-sat"><span>法人向けB2B店（WooCommerce）</span><em>無料版のみでOK</em></div>
-						<div class="topo-sat"><span>特設・季節店（WooCommerce）</span><em>無料版のみでOK</em></div>
-					</div>
-				</div>
-				<figure class="bento-shot">
-					<img src="img/multi-store-prices.webp" width="1280" height="1383" alt="複数店舗の価格管理のプレビュー" data-zoom loading="lazy" decoding="async">
-					<figcaption>「複数店舗の価格管理」プレビュー（見本・架空の店舗）</figcaption>
-				</figure>
-			</article>
+			</div>
+			<figure class="shot">
+	<a href="img/freemius-trial.webp" data-zoom><img src="img/freemius-trial.webp" width="900" height="1107" alt="お試しの申し込み画面。メールアドレス、名、姓の欄と「トライアルを開始」のボタンがある" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>お試しの申し込み画面（2026年12月24日に撮影）</figcaption>
+</figure>
 		</div>
 
-		<div class="limits-box" style="margin-top:20px">
-			<strong>Pro を使うために必要なもの</strong>
-			<ul>
-				<li>無料版の TY 消費税ナビ（有効にしたまま Pro を追加）と WooCommerce</li>
-				<li>WordPress 6.5 以降、PHP 8.1 以降</li>
-				<li>Pro の帳票・仕訳・月次の売上資料・入金照合は WooCommerce の注文が対象です（Welcart の注文には使えません）。</li>
-			</ul>
+		<div class="two">
+			<div>
+				<h3 id="tested">確かめた環境（版 1.1.0・2026年12月24日）</h3>
+				<dl class="tested">
+					<dt>主な環境</dt><dd>WordPress 7.2、WooCommerce 11.3.2、PHP 8.3、MariaDB 10.11</dd>
+					<dt>古い版</dt><dd>WordPress 6.5、WooCommerce 10.7.0</dd>
+					<dt>ほかの PHP</dt><dd>8.1、8.2、8.4（新しい注文の保存方式で確認。8.2 は一部の試験だけ）</dd>
+					<dt>注文の保存方式</dt><dd>WooCommerce の新しい方式（HPOS）と、以前の方式</dd>
+					<dt>マルチサイト</dt><dd>PHP 8.3 で確認</dd>
+				</dl>
+				<p class="note">必要なもの：WordPress 6.5以上、PHP 8.1以上、WooCommerce 10.7以上、データベースの InnoDB テーブル。</p>
+			</div>
+			<div>
+				<h3 id="untested">まだ確かめていないこと</h3>
+				<ul class="untested">
+					<li>送り状ソフト（ヤマト・佐川・日本郵便）での実際の取り込み</li>
+					<li>会計ソフト（弥生・freee・マネーフォワード）での実際の取り込み</li>
+					<li>実際の銀行からダウンロードした明細の読み込み</li>
+					<li>PHP 8.1・8.2・8.4 での、以前の注文の保存方式とマルチサイト</li>
+					<li>版 1.1.0 での Welcart との組み合わせの試験</li>
+				</ul>
+				<p><b>上の3つは、お試しの14日間に、少ない件数で先に確かめてください。</b>合わなければ、買わずにやめて大丈夫です。</p>
+			</div>
+		</div>
+
+		<h3>データと、税務の判断</h3>
+		<div class="safe-grid">
+			<div class="safe-card"><h3>データは店のサイトの中に</h3><p>帳票の控え、設定、照合の記録は、店の WordPress に保存します。銀行の明細も外へ送りません。Pro が通信するのは、ライセンスの確認（Freemius）と、店が登録した自分の別店舗だけです。</p></div>
+			<div class="safe-card"><h3>Pro を削除しても、帳票は残る</h3><p>発行した帳票、設定、履歴、入金の記録は残り、帳票は無料版で開けます。消えるのは、別店舗への接続情報、作業途中の下書き、予約などです。</p></div>
+			<div class="safe-card"><h3>税務の判断はしません</h3><p>商品の消費税区分、帳票の内容、会計の税区分を決めるのは、店と税理士です。商品が軽減税率の対象かどうかを、自動で判断することもありません。</p></div>
 		</div>
 	</div>
 </section>
 
-<!-- ========================== 5. FREE EDITION ========================== -->
 <section id="free" class="paper">
 	<div class="wrap">
-		<div class="sec-head" data-reveal>
-			<span class="kicker">まずは無料版から（件数・期間制限なし）</span>
-			<h2>無料版の TY 消費税ナビだけで、ここまでそろっています</h2>
-			<p class="lead">Pro は無料版から何も取り上げません。日本の WooCommerce 店舗に必要な税額記録と5種類の帳票はすべて無料版に含まれます（WordPress.org 登録名：<code>TYStudio Japanese Tax and Store Records</code>）。</p>
+		<div class="sec-head">
+			<h2>無料版だけでも、ここまでできます</h2>
+			<p class="lead">件数や期間の制限はありません。先に無料版を使い、手間が増えてから Pro を考えても遅くありません。</p>
+		</div>
+		<div class="free-grid">
+			<div class="free-card"><h3>税額の記録と5種類の帳票</h3><p>注文ごとに税率と税額を記録します。適格請求書、適格返還請求書、領収書、納品書、ギフト納品書を、1件ずつ確かめて発行できます。</p></div>
+			<div class="free-card"><h3>月別の売上と返金</h3><p>税率ごとに集計し、CSV で保存できます。記録と今の注文の違いを調べる監査もあります。</p></div>
+			<div class="free-card"><h3>日本向けの購入手続き</h3><p>ふりがな、配達希望日時、休業日。銀行振込の支店名、郵便振替、店頭払い、代金引換の手数料も設定できます。</p></div>
+			<div class="free-card"><h3>価格の一括変更</h3><p>変更の内容を確かめてから、すぐに、または日時を決めて変えられます。元に戻すこともできます。</p></div>
+			<div class="free-card"><h3>税込価格と特定商取引法の表記</h3><p>どちらも、ページに置けるブロックがあります。投稿や固定ページの価格を探して、選んだ所だけ置き換えることもできます。</p></div>
+			<div class="free-card"><h3>Welcart の確認</h3><p>SKU 別の価格と、注文に保存された税率を確認できます。帳票と Pro は WooCommerce の店だけで使えます。</p></div>
+		</div>
+		<div class="cta-row">
+			<a class="btn btn-main" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/">無料版を見る（WordPress.org）</a>
+			<a class="text-link" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/?preview=1">入れずにブラウザーで試す</a>
 		</div>
 
-		<div class="free-grid" data-reveal>
-			<div class="free-card">
-				<h3>注文ごとの税額記録</h3>
-				<ul>
-					<li>購入時に明細ごとの消費税区分・取引の種類・税額を記録</li>
-					<li>注文メールに税率ごとの税抜金額と税額の内訳を追記（日本円）</li>
-					<li>注文編集画面で記録を確認（導入前の過去注文は消費税区分なしのため帳票不可）</li>
-				</ul>
-			</div>
-			<div class="free-card">
-				<h3>5種類の帳票発行</h3>
-				<ul>
-					<li>適格請求書・適格返還請求書・領収書・納品書・ギフト納品書</li>
-					<li>発行前プレビュー確認・控え保存・値引額の内訳表示</li>
-					<li>会員はマイアカウントから自分の帳票を閲覧・PDF 保存可能</li>
-				</ul>
-			</div>
-			<div class="free-card">
-				<h3>引渡し・領収と差額精算</h3>
-				<ul>
-					<li>明細ごとの引渡日・数量・領収日・金額を記録</li>
-					<li>購入時と引渡し時で税率が異なる注文は帳票発行を保留し、差額精算を承認記録</li>
-				</ul>
-			</div>
-			<div class="free-card">
-				<h3>集計と毎週の自動監査</h3>
-				<ul>
-					<li>「月別の売上と返金」で税率・区分別に集計し CSV 保存</li>
-					<li>「注文の監査」で期間監査・毎週1回の自動監査（注文データは書き換えません）</li>
-				</ul>
-			</div>
-			<div class="free-card">
-				<h3>価格・税率の一括変更</h3>
-				<ul>
-					<li>SKU の2時点税率比較、商品の一括変更（日時予約・作業ごとの復元付き）</li>
-					<li>税率 CSV 書き出し・照合、店舗で確認した購入時税率カレンダー</li>
-				</ul>
-			</div>
-			<div class="free-card">
-				<h3>日本向け購入手続き＆決済</h3>
-				<ul>
-					<li>ふりがな・配達希望日・時間帯・注文締切・休業期間</li>
-					<li>国内銀行振込（支店名・口座種別）・郵便振替・店頭払い・代金引換手数料</li>
-				</ul>
-			</div>
-			<div class="free-card">
-				<h3>価格表示・特商法・リハーサル</h3>
-				<ul>
-					<li>税込価格ブロック（店内飲食／持ち帰り2価格対応）・特定商取引法表記ブロック</li>
-					<li>掲載価格の検索置換・指定日時のページプレビュー・施行日リハーサル</li>
-				</ul>
-			</div>
-			<div class="free-card">
-				<h3>サイトヘルス＆アクセス制限</h3>
-				<ul>
-					<li>HTTPS・ファイル編集権限・自動更新の確認項目をサイトヘルスに追加</li>
-					<li>XML-RPC やログイン連続失敗の項目別制限</li>
-				</ul>
-			</div>
-			<div class="free-card">
-				<h3>Welcart の確認にも対応</h3>
-				<ul>
-					<li>「Welcart の記録」で SKU 別の価格と注文明細の保存税率を確認できます</li>
-				</ul>
-			</div>
-		</div>
-
-		<div class="honest-box">
-			<p style="margin-bottom:6px"><strong>無料版の考え方（大切な約束）</strong></p>
-			<p style="margin:0;font-size:14.5px;color:var(--sub)">商品の消費税区分を自動で判断する機能はありません。価格・税率の変更や帳票の発行は、店舗が内容を確認して確定したときだけです。飲食料品の消費税率は、2027年4月1日から2029年3月31日までの2年間、1% になります（令和8年法律第102号。<a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf" rel="noopener">国税庁 Q&amp;A</a> 問1-1）。公開中の版は、この税率と期間を法律の成立前の内容として収録しており、管理画面の試算だけに使います。無料版は外部サービスと通信しません。</p>
-		</div>
-
-		<!-- Free Edition Interactive Proof: 2027 Tax Rate Transition & Dual-Price Rehearsal Lab -->
-		<div class="rehearsal-shell" id="tax-rehearsal" style="margin-top:22px" data-reveal>
+		<div class="tax-box" id="tax-2027">
+			<h3>2027年4月1日からの、飲食料品の税率について</h3>
+			<p>飲食料品の消費税率は、2027年4月1日から2029年3月31日まで1%です（令和8年法律第102号。<a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf" rel="noopener">国税庁 Q&amp;A</a> 問1-1）。税率は、原則として引き渡した日で決まります（問1-3）。通信販売には、条件に当てはまると4月1日以後の引渡しでも8%になる例外があります（問1-6）。</p>
+			<p>この準備は無料版でできます。版 1.1.0 の動きは次のとおりです。</p>
+			<ul>
+				<li>「税込価格」のブロックの表示は、2027年4月1日の午前0時に、8%から1%の価格へ変わります。</li>
+				<li><strong>購入手続きの税率は、自動では変わりません。</strong>店が「購入時の税率カレンダー」に、1%と、始まる日・戻す日を登録します。</li>
+				<li>どの注文が通信販売の例外に当たるかを判断する機能はありません。税理士にご確認ください。</li>
+			</ul>
+			<details class="fold" id="tax-lab"><summary>注文と引渡しで税率が変わる場面を試す</summary><div class="fold-body"><noscript><p class="nojs">この体験には JavaScript が必要です。</p></noscript><div class="js-only"><div class="rehearsal-shell" id="tax-rehearsal">
 			<div class="reh-card">
-				<span class="kicker" style="margin-bottom:2px">無料版だけの実力体験：税率変更またぎ注文の自動保留</span>
-				<h3 style="margin:0;font-size:17.5px">購入時と引渡時で税率が変わる注文をどう守るか</h3>
-				<p class="note" style="margin:0">※ 2027年4月1日から飲食料品の税率が 8% から 1% に変わる場面の試算です（令和8年法律第102号）。税率は引渡しの日で決まります（国税庁 Q&amp;A 問1-3）。通信販売には、条件を満たすと 4月1日以後の引渡しでも 8% になる取扱いがあります（問1-6）。この試算には含めていません。実際の税率は、店舗が確認して登録した「購入時の税率カレンダー」に従います。</p>
+				<span class="kicker" style="margin-bottom:2px">無料版の機能</span>
+				<h3 style="margin:0;font-size:17.5px">注文と引渡しで税率が変わるとき</h3>
+				<p class="note" style="margin:0">飲食料品の税率が8%から1%に変わる場面の試算です。通信販売の例外（問1-6）は含めていません。実際の購入手続きの税率は、店が登録した内容に従います。</p>
 				<div class="field-grid">
 					<label class="field">注文日（購入時）
 						<select id="reh-order-date">
@@ -754,9 +624,9 @@
 			</div>
 
 			<div class="reh-card">
-				<span class="kicker" style="margin-bottom:2px">無料版ブロック体験：税込価格ブロック（2価格表示）</span>
-				<h3 style="margin:0;font-size:17.5px">店内飲食と持ち帰りの税込価格を自動表示</h3>
-				<p class="note" style="margin:0">左の税抜価格と引渡日を変えると、商品ページや固定ページに置ける「税込価格」ブロックの表示が連動します。</p>
+				<span class="kicker" style="margin-bottom:2px">無料版の機能</span>
+				<h3 style="margin:0;font-size:17.5px">「税込価格」ブロックの表示</h3>
+				<p class="note" style="margin:0">投稿や固定ページに置けるブロックです。税抜価格と日付を変えると、表示が変わります。</p>
 				<div class="dual-price-box">
 					<div class="dual-tile">
 						<small>店内飲食（標準税率 10%）</small>
@@ -766,450 +636,155 @@
 					<div class="dual-tile">
 						<small>お持ち帰り（飲食料品）</small>
 						<strong id="reh-takeout">3,030円</strong>
-						<span id="reh-takeout-rate">引渡日時点の試算</span>
+						<span id="reh-takeout-rate"></span>
 					</div>
 				</div>
-				<p class="note" style="margin:0">無料版にはこのほか「特定商取引法に基づく表記」ブロック、指定日時のページプレビュー、施行日リハーサル、商品一括変更の予約と復元まで含まれています。</p>
+
 			</div>
 		</div>
-
-		<div class="limits-box">
-			<strong>無料版の動作要件</strong>
-			<ul>
-				<li>WordPress 6.5 以降、PHP 8.1 以降（注文記録・帳票・購入手続きには WooCommerce が必要）</li>
-				<li>商品の一括変更・予約実行・復元には MySQL / MariaDB の InnoDB テーブルが必要（SQLite や Redis 等の外部オブジェクトキャッシュ構成では動作しません）</li>
-			</ul>
-		</div>
-
-		<div class="cta-row" style="margin-top:20px">
-			<a class="btn btn-main" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/">無料版を入れる（WordPress 公式ディレクトリ）</a>
-			<a class="btn btn-sub" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/?preview=1">入れずに試す（ライブプレビュー）</a>
+</div></div></details>
 		</div>
 	</div>
 </section>
 
-<!-- ===================== 6. FILTERABLE COMPARISON MATRIX ===================== -->
 <section id="compare">
 	<div class="wrap">
-		<div class="sec-head" data-reveal>
-			<span class="kicker">機能一覧比較</span>
-			<h2>無料版と Pro のちがい</h2>
-			<p class="lead">用途で絞り込んで、無料版だけで足りるか・Pro で何が省力化されるかを一覧で確認できます。</p>
-		</div>
-
-		<div class="pill-row" style="margin-bottom:14px" role="group" aria-label="比較表フィルター">
-			<button type="button" class="pill is-active" data-cmp-filter="all">すべて表示（19項目）</button>
-			<button type="button" class="pill" data-cmp-filter="free">無料版でできること</button>
-			<button type="button" class="pill" data-cmp-filter="pro">Pro で増えること</button>
-			<button type="button" class="pill" data-cmp-filter="daily">日次出荷・催促・領収書</button>
-			<button type="button" class="pill" data-cmp-filter="acct">経理・仕訳・複数店舗</button>
-		</div>
-
-		<div class="table-wrap" data-reveal>
-			<table class="cmp">
-				<thead><tr><th>機能・項目</th><th class="c">無料版</th><th class="c">Pro</th></tr></thead>
-				<tbody>
-					<tr data-cat="free acct"><td>注文ごとの消費税区分と税額の記録、注文メールの税率別内訳</td><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="free daily"><td>帳票5種の発行（注文ごとにプレビュー確認）と控え保存・お客様閲覧</td><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="free acct"><td>引渡し・領収記録、引渡し後の差額精算</td><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="free acct"><td>月別の売上と返金（税率・消費税区分ごと CSV）、注文の監査</td><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="free acct"><td>商品の一括変更（予約・復元つき）、税率 CSV、購入時の税率カレンダー</td><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="free daily"><td>日本向けの購入手続き、国内振込・郵便振替・店頭払い・代金引換</td><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="free"><td>価格ブロック、特定商取引法に基づく表記、掲載価格の検索置換、プレビュー</td><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="free"><td>サイトヘルスの確認、ログインとアクセスの制限</td><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="pro daily"><td>帳票の自動発行（入金待ち・入金済み・完了のとき。初期状態オフ・代引き領収書ガード）</td><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="pro daily"><td>帳票の一括発行（期間と注文ステータスで選び、確認して発行）</td><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="pro daily"><td>送り状 CSV（ヤマト B2・佐川 e飛伝III・ゆうプリR・クリックポスト形式）とピッキング一覧</td><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="pro daily"><td>未入金注文の自動催促メールと、期限超過注文の一括キャンセル（確認チェック付き）</td><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="pro daily"><td>購入者セルフ領収書（宛名・但し書き指定・初回固定・再発行表示）と帳票アーカイブ ZIP</td><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="pro acct"><td>会計ソフト用の仕訳 CSV（弥生会計・freee 会計・マネーフォワード クラウド会計向け）</td><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="pro acct"><td>月次の売上資料（1か月分を1つの ZIP に＋過去月の変化確認）</td><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="pro acct"><td>銀行明細の入金照合（手数料差額警告・和暦・複数注文まとめ払い対応）</td><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="pro daily"><td>帳票デザイン（ロゴ・印影・見出しの下線色・配置・余白・順序）</td><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="pro acct"><td>複数店舗の価格管理・税率表、店舗の状況レポート、WP-CLI</td><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
-					<tr data-cat="free pro"><td>ご質問の窓口</td><td class="c" style="font-size:12.5px">WP.org フォーラム</td><td class="c" style="font-size:12.5px">お問い合わせフォーム</td></tr>
-				</tbody>
-			</table>
-		</div>
-	</div>
-</section>
-
-<!-- ================ 7. HONEST FIT DIAGNOSIS & ROI CALCULATOR ================ -->
-<section id="fit-diag" class="paper">
-	<div class="wrap diag-roi-grid">
-		<div>
-			<div class="sec-head" data-reveal>
-				<span class="kicker">10秒 正直な向き・不向き診断</span>
-				<h2>ご自身の店舗に Pro が本当に必要か、10秒で判定します</h2>
-				<p class="lead">チェックが 0 個なら「無料版だけで十分です」とはっきりご案内します。</p>
-			</div>
-
-			<div class="fd-shell" data-reveal>
-				<div class="fd-checks">
-					<label class="fd-opt"><input type="checkbox" value="auto" checked> 入金確認のたびに請求書・領収書・納品書を手で発行したくない</label>
-					<label class="fd-opt"><input type="checkbox" value="ship" checked> 毎朝、ヤマト B2・佐川 e飛伝III・ゆうプリR・クリックポスト用に送り状データを作っている</label>
-					<label class="fd-opt"><input type="checkbox" value="rem"> 銀行振込や郵便振替の未入金催促と期限超過キャンセルを楽にしたい</label>
-					<label class="fd-opt"><input type="checkbox" value="self"> 「法人名・但し書き入りの領収書がほしい」という問い合わせを減らしたい</label>
-					<label class="fd-opt"><input type="checkbox" value="acct"> 毎月の売上・返金を弥生・freee・マネーフォワード向けの仕訳 CSV や月次 ZIP で渡したい</label>
-					<label class="fd-opt"><input type="checkbox" value="bank"> 銀行明細 CSV と注文一覧の見比べ（入金消込）を効率化したい</label>
-					<label class="fd-opt"><input type="checkbox" value="multi"> 複数店舗の価格・税率表を1か所から管理したい</label>
-					<label class="field" style="margin-top:4px">Pro を入れるサイト数
-						<select id="fd-sites">
-							<option value="1">1サイト（自店舗が1つ）</option>
-							<option value="5">2〜5サイト（複数店舗を運営）</option>
-							<option value="unlimited">6サイト以上（制作会社・多数店舗）</option>
-						</select>
-					</label>
-				</div>
-				<div class="fd-result" aria-live="polite">
-					<h3 id="fd-title"></h3>
-					<p id="fd-desc"></p>
-					<ul id="fd-list"></ul>
-					<a class="btn btn-amber" id="fd-cta" href="#try">14日間 無料で試す</a>
-				</div>
-			</div>
-		</div>
-
-		<!-- ROI Calculator -->
-		<div class="roi-shell" id="roi-calc" data-reveal>
-			<div class="roi-sliders">
-				<div>
-					<span class="kicker">毎月どれくらい時間が浮くか（試算目安）</span>
-					<h3 style="font-size:22px;margin:4px 0 6px">手作業の時間と Pro 料金を比べる</h3>
-					<p class="note" style="margin:0">※ 注文1件あたり帳票・出荷転記2分、銀行振込消込2.5分、月末仕訳・資料整理90分として計算する目安です。実際の短縮時間は店舗の運用により異なります。</p>
-				</div>
-				<div class="roi-row">
-					<label for="roi-orders"><span>月の注文数（1サイトあたり）</span><span id="roi-orders-val">80 件 / 月</span></label>
-					<input type="range" id="roi-orders" min="10" max="500" step="10" value="80">
-				</div>
-				<div class="roi-row">
-					<label for="roi-bacs"><span>うち銀行振込・郵便振替</span><span id="roi-bacs-val">15 件 / 月</span></label>
-					<input type="range" id="roi-bacs" min="0" max="150" step="5" value="15">
-				</div>
-				<div class="roi-row">
-					<label for="roi-sites"><span>Pro を入れるサイト数</span><span id="roi-sites-val">1 サイト</span></label>
-					<input type="range" id="roi-sites" min="1" max="6" step="1" value="1">
-				</div>
-			</div>
-			<div class="roi-card">
-				<span style="font-size:13px;color:#cbd5e1;font-weight:700">削減できる手作業の目安</span>
-				<div class="roi-big" id="roi-hours-out">約 4.8 時間 / 月</div>
-				<div class="roi-sub-grid">
-					<div><span>該当プラン（年額）</span><b id="roi-plan-out"></b></div>
-					<div><span>長く使うなら</span><b id="roi-break-out"></b></div>
-				</div>
-				<a class="btn btn-amber" href="#try" style="margin-top:6px">まずは14日間 無料で試す</a>
-			</div>
-		</div>
-	</div>
-</section>
-
-<!-- =========================== 8. 3-STEP START =========================== -->
-<section id="steps">
-	<div class="wrap narrow">
-		<div class="sec-head" data-reveal>
-			<span class="kicker">導入はシンプル</span>
-			<h2>使い方は、3つの手順だけ</h2>
-			<p class="lead">帳票の自動発行を始めるまでの流れです。ライセンス有効化後は「まずはここから」に各画面への案内が出ます。</p>
-		</div>
-		<ol class="steps" data-reveal>
-			<li>無料版の「注文の帳票」画面の「帳票設定」で、発行者と適格請求書発行事業者登録番号を保存します。</li>
-			<li>Pro の「帳票の自動発行」で、発行する場面（入金待ち・入金済み・完了）と担当スタッフを選びます。</li>
-			<li>発行できなかった注文だけを一覧で確かめ、原因を直して「もう一度試す」を押します。</li>
-		</ol>
-	</div>
-</section>
-
-<!-- ============================= 9. PRICING ============================= -->
-<!-- CHECKOUT CONFIG: Product 47471 / Plan 83558 / Annual $39-$79-$149 / Lifetime $79-$159-$299 -->
-<section id="price" class="paper">
-	<div class="wrap">
-		<div class="trial-banner" id="try" data-reveal>
-			<div>
-				<h2>Pro を 14日間、無料で試せます</h2>
-				<p>カードの登録は要りません。メールアドレスと名前だけで始められます。14日が過ぎても料金はかからず、終了の手続きも不要です。</p>
-				<p class="note" style="margin:0">先に無料の TY 消費税ナビと WooCommerce を有効にしてください。申し込み画面は英語です（<a href="#flow">6か所ピン解説</a>）。お試し終了後も、発行済みの帳票と設定は消えません。</p>
-			</div>
-			<div style="display:grid;gap:10px">
-				<a class="btn btn-amber" data-checkout="trial" href="https://checkout.freemius.com/plugin/47471/plan/83558/?trial=free">14日間 無料で試す（カード不要）</a>
-				<a class="btn btn-ghost btn-sm" href="#flow">英語の申し込み画面の見方を見る</a>
-			</div>
-		</div>
-
-		<div class="sec-head" data-reveal>
-			<span class="kicker">明確な 3 プラン（14日以内 全額返金）</span>
-			<h2>価格</h2>
-			<p class="lead">年額と買い切りから選べます。円はおおよその目安（1ドル＝150円換算・100円単位切り上げ）で、実際の請求額はカード会社のレートで決まります。</p>
-		</div>
-
-		<div class="plans" data-reveal>
-			<div class="plan pop">
-				<span class="plan-badge">定番・買い切りは年額のほぼ2年分</span>
-				<h3>1サイト</h3>
-				<div class="who">お店のサイトが1つの方</div>
-				<div class="price-row"><div>年額<span class="y">毎年の支払い</span></div><div><b>$39</b><span class="y">約5,900円</span></div></div>
-				<!-- LIFETIME:START -->
-				<div class="price-row"><div>買い切り<span class="y">一度の支払い</span></div><div><b>$79</b><span class="y">約11,900円</span></div></div>
-				<!-- LIFETIME:END -->
-				<div class="btns">
-					<!-- LIFETIME:START -->
-					<a class="btn btn-amber" data-checkout="lifetime-1" href="https://checkout.freemius.com/plugin/47471/plan/83558/?licenses=1&amp;billing_cycle=lifetime">買い切りで購入（$79）</a>
-					<!-- LIFETIME:END -->
-					<a class="btn btn-sub" data-checkout="annual-1" href="https://checkout.freemius.com/plugin/47471/plan/83558/?licenses=1&amp;billing_cycle=annual">年額で購入（$39）</a>
-				</div>
-			</div>
-
-			<div class="plan">
-				<h3>5サイト</h3>
-				<div class="who">複数の店舗のサイトをお持ちの方</div>
-				<div class="price-row"><div>年額<span class="y">毎年の支払い</span></div><div><b>$79</b><span class="y">約11,900円</span></div></div>
-				<!-- LIFETIME:START -->
-				<div class="price-row"><div>買い切り<span class="y">一度の支払い</span></div><div><b>$159</b><span class="y">約23,900円</span></div></div>
-				<!-- LIFETIME:END -->
-				<div class="btns">
-					<!-- LIFETIME:START -->
-					<a class="btn btn-main" data-checkout="lifetime-5" href="https://checkout.freemius.com/plugin/47471/plan/83558/?licenses=5&amp;billing_cycle=lifetime">買い切りで購入（$159）</a>
-					<!-- LIFETIME:END -->
-					<a class="btn btn-sub" data-checkout="annual-5" href="https://checkout.freemius.com/plugin/47471/plan/83558/?licenses=5&amp;billing_cycle=annual">年額で購入（$79）</a>
-				</div>
-			</div>
-
-			<div class="plan">
-				<h3>サイト数無制限</h3>
-				<div class="who">お客様の店舗を制作・運用する方</div>
-				<div class="price-row"><div>年額<span class="y">毎年の支払い</span></div><div><b>$149</b><span class="y">約22,400円</span></div></div>
-				<!-- LIFETIME:START -->
-				<div class="price-row"><div>買い切り<span class="y">一度の支払い</span></div><div><b>$299</b><span class="y">約44,900円</span></div></div>
-				<!-- LIFETIME:END -->
-				<div class="btns">
-					<!-- LIFETIME:START -->
-					<a class="btn btn-main" data-checkout="lifetime-unlimited" href="https://checkout.freemius.com/plugin/47471/plan/83558/?licenses=unlimited&amp;billing_cycle=lifetime">買い切りで購入（$299）</a>
-					<!-- LIFETIME:END -->
-					<a class="btn btn-sub" data-checkout="annual-unlimited" href="https://checkout.freemius.com/plugin/47471/plan/83558/?licenses=unlimited&amp;billing_cycle=annual">年額で購入（$149）</a>
-				</div>
-			</div>
-		</div>
-
-		<h3 style="margin-top:28px">年額と買い切りの違い</h3>
-		<dl class="tested">
-			<dt>年額</dt><dd>購入から1年間、新しい版とサポートを受けられます。止めるまで1年ごとに自動更新されます。更新を止めたあとも、そのとき入っている版の Pro 機能はそのまま使い続けられ、止まるのは新しい版とサポートだけです。</dd>
-			<!-- LIFETIME:START -->
-			<dt>買い切り</dt><dd>支払いは一度だけです。その後の新しい版とサポートに追加料金はかかりません。</dd>
-			<!-- LIFETIME:END -->
-		</dl>
-		<ul class="note" style="margin-top:14px">
-			<li>購入から14日以内なら、理由を問わず全額返金します（お問い合わせフォームからご連絡ください）。</li>
-			<li>サイトの数は Pro を入れるサイトの数です。複数店舗機能で接続される側の店舗は無料版だけで足ります。</li>
-			<li>購入前のご質問は<a href="https://docs.google.com/forms/d/e/1FAIpQLSfSLP8WiMXe-OllE_s7lrEUvJwfhodS5lD_4Aneo2oqyHm_vw/viewform">お問い合わせフォーム</a>からどうぞ（日本語・通常3営業日以内に返信）。</li>
+		<div class="sec-head"><h2>機能の一覧</h2></div>
+		<details class="fold" id="pro"><summary>Pro の10の機能と、それぞれの注意</summary><div class="fold-body">
+		<ul class="feats">
+			<li id="auto"><h3>帳票の自動発行</h3><p>入金待ち、入金済み、完了のときに、適格請求書、領収書、納品書を発行します。発行できなかった注文は、理由と一緒に一覧に残ります。</p><p class="feat-note">最初はオフです。代金引換などの領収書と、適格返還請求書は自動で発行しません。</p></li>
+			<li id="bulk"><h3>帳票の一括発行</h3><p>期間と注文の状態で選び、宛名と金額を確かめてから、まとめて発行します。</p><p class="feat-note">1回に100件、366日以内の注文までです。</p></li>
+			<li id="shipping"><h3>送り状 CSV・ピッキング一覧</h3><p>4つの形式の送り状 CSV と、商品ごとの合計数を出します。代引として扱う支払い方法も選べます。</p><p class="feat-note">ヤマトの形式には、契約の顧客コードと運賃管理番号が必要です。クリックポストは代引に使えず、1つのファイルに40件までです。</p></li>
+			<li id="reminders"><h3>未入金の催促・期限の管理</h3><p>決めた日数で催促メールを送ります。自分で送るときと、まとめてキャンセルするときは、確認画面で対象を確かめます。</p><p class="feat-note">最初はオフです。有効にした後の注文だけにするか、以前の注文も含めるかを選べます。自動ではキャンセルしません。</p></li>
+			<li id="self-receipt"><h3>セルフ領収書・帳票の保管</h3><p>購入者が自分で領収書を発行します。店は、期間を選んで帳票の控えと一覧を ZIP で保存できます。</p><p class="feat-note">2,000件を超える期間は、複数の ZIP に分かれます。電子保存の要件は税理士にご確認ください。</p></li>
+			<li id="journal"><h3>会計ソフト用の仕訳</h3><p>月の売上と返金を、弥生、freee、マネーフォワードに向けた形式の CSV にします。税区分に税率がないときや、軽減税率に合わないときは止めます。</p><p class="feat-note">各社のソフトでの取り込みは、まだ確かめていません。</p></li>
+			<li id="monthly"><h3>月次の売上資料</h3><p>1か月分の売上、返金、確認が必要な点などを、1つの ZIP にまとめます。渡したあとに数字が変わった月も調べられます。</p><p class="feat-note">売上は、注文を受けた月で数えます。</p></li>
+			<li id="bank"><h3>銀行明細の入金照合</h3><p>明細の CSV と入金待ちの注文を見比べ、承認した注文だけを入金済みにします。同じ入金は2回承認できません。</p><p class="feat-note">明細は 2MB・5,000行までです。発行した領収書がある注文などは、承認を取り消せません。</p></li>
+			<li id="design"><h3>帳票デザイン</h3><p>ロゴ、印影、下線の色、余白、並び順を変えられます。</p><p class="feat-note">画像は PNG か JPEG で、256 KiB・縦横4,096ピクセルまでです。</p></li>
+			<li id="stores"><h3>複数店舗の管理</h3><p>無料版を入れた別の店舗の価格、消費税区分、税率表を、確かめてから変更します。</p><p class="feat-note">店舗が1つなら使いません。つなげるのは、外部に公開されているアドレスの店舗です。</p></li>
 		</ul>
+		<div class="shots3">
+			<figure class="shot">
+	<a href="img/hero-auto-documents.webp" data-zoom><img src="img/hero-auto-documents.webp" width="1280" height="1776" alt="帳票の自動発行の設定画面" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>帳票の自動発行</figcaption>
+</figure>
+			<figure class="shot">
+	<a href="img/unpaid-reminders.webp" data-zoom><img src="img/unpaid-reminders.webp" width="1280" height="1183" alt="未入金の催促の画面。入金待ちの注文と経過日数が並ぶ" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>未入金の催促</figcaption>
+</figure>
+			<figure class="shot">
+	<a href="img/document-archive.webp" data-zoom><img src="img/document-archive.webp" width="1280" height="662" alt="発行した帳票を期間で選んで ZIP で保存する画面" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>帳票の保管</figcaption>
+</figure>
+			<figure class="shot">
+	<a href="img/accounting-journals.webp" data-zoom><img src="img/accounting-journals.webp" width="1280" height="1348" alt="会計ソフト用の仕訳の画面" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>会計ソフト用の仕訳</figcaption>
+</figure>
+			<figure class="shot">
+	<a href="img/document-design.webp" data-zoom><img src="img/document-design.webp" width="1280" height="1224" alt="帳票デザインの設定画面。ロゴと印影の見本が表示される" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>帳票デザイン</figcaption>
+</figure>
+			<figure class="shot">
+	<a href="img/multi-store-prices.webp" data-zoom><img src="img/multi-store-prices.webp" width="1280" height="1401" alt="複数店舗の価格を比べる画面" loading="lazy" decoding="async"><span class="shot-zoom">拡大する</span></a>
+	<figcaption>複数店舗の価格</figcaption>
+</figure>
+		</div>
+		</div></details>
+		<details class="fold" id="compare-table"><summary>無料版と Pro の比較表</summary><div class="fold-body">
+			<div class="pill-row js-only" style="margin-bottom:14px" role="group" aria-label="比較表の絞り込み">
+				<button type="button" class="pill is-active" aria-pressed="true" data-cmp-filter="all">すべて</button>
+				<button type="button" class="pill" aria-pressed="false" data-cmp-filter="free">無料版でできること</button>
+				<button type="button" class="pill" aria-pressed="false" data-cmp-filter="pro">Pro で増えること</button>
+				<button type="button" class="pill" aria-pressed="false" data-cmp-filter="daily">毎日の作業</button>
+				<button type="button" class="pill" aria-pressed="false" data-cmp-filter="acct">経理・複数店舗</button>
+			</div>
+			<div class="table-wrap" tabindex="0" role="region" aria-label="無料版と Pro の比較表"><table class="cmp">
+				<thead><tr><th scope="col">機能</th><th scope="col" class="c">無料版</th><th scope="col" class="c">Pro</th></tr></thead>
+				<tbody>
+					<tr data-cat="free acct"><th scope="row">注文ごとの消費税区分と税額の記録、注文メールの税率別内訳</th><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="free daily"><th scope="row">帳票5種の発行（注文ごとにプレビュー確認）と控え保存・お客様閲覧</th><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="free acct"><th scope="row">引渡し・領収の記録と、税率が変わった注文の差額精算の記録</th><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="free acct"><th scope="row">月別の売上と返金（税率・消費税区分ごと CSV）、注文の監査</th><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="free acct"><th scope="row">商品の一括変更（予約・復元つき）、税率 CSV、購入時の税率カレンダー</th><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="free daily"><th scope="row">日本向けの購入手続き、国内振込・郵便振替・店頭払い・代金引換</th><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="free"><th scope="row">価格ブロック、特定商取引法に基づく表記、掲載価格の検索置換、プレビュー</th><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="free"><th scope="row">サイトヘルスの確認、ログインとアクセスの制限</th><td class="c"><span class="mark-yes">○</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="pro daily"><th scope="row">帳票の自動発行（入金待ち・入金済み・完了のとき。初期状態はオフ）</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="pro daily"><th scope="row">帳票の一括発行（期間と注文ステータスで選び、確認して発行）</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="pro daily"><th scope="row">送り状 CSV（ヤマト B2・佐川 e飛伝III・ゆうプリR・クリックポスト形式）とピッキング一覧</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="pro daily"><th scope="row">未入金注文の自動催促メールと、期限超過注文の一括キャンセル（確認チェック付き）</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="pro daily"><th scope="row">購入者セルフ領収書（宛名・但し書き指定・初回固定・再発行表示）と帳票アーカイブ ZIP</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="pro acct"><th scope="row">会計ソフト用の仕訳 CSV（弥生会計・freee 会計・マネーフォワード クラウド会計向け）</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="pro acct"><th scope="row">月次の売上資料（1か月分を1つの ZIP に＋過去月の変化確認）</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="pro acct"><th scope="row">銀行明細の入金照合</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="pro daily"><th scope="row">帳票デザイン（ロゴ・印影・見出しの下線色・配置・余白・順序）</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="pro acct"><th scope="row">複数店舗の価格管理・税率表、店舗の状況レポート、WP-CLI</th><td class="c"><span class="mark-no">－</span></td><td class="c"><span class="mark-yes">○</span></td></tr>
+					<tr data-cat="free pro"><th scope="row">ご質問の窓口</th><td class="c" style="font-size:12.5px">WordPress.org のフォーラム</td><td class="c" style="font-size:12.5px">お問い合わせフォーム</td></tr>
+				</tbody>
+			</table></div>
+		</div></details>
 	</div>
 </section>
 
-<!-- =========================== 10. TRUST & SAFETY =========================== -->
-<section id="trust">
-	<div class="wrap">
-		<div class="sec-head" data-reveal>
-			<span class="kicker">データ保護・自動試験・誠実な線引き</span>
-			<h2>安心して使っていただくために</h2>
-		</div>
-
-		<div class="safe-grid" data-reveal>
-			<div class="safe-card">
-				<h3>データは店舗の WordPress に</h3>
-				<p>帳票の控え・設定・月次資料の記録・入金照合の記録は店舗のデータベースに保存します。TYStudio が受け取る仕組みはありません。</p>
-			</div>
-			<div class="safe-card">
-				<h3>無料版は外部通信なし</h3>
-				<p>無料版は外部サービスと一切通信しません。メールは店舗が選んだときだけ WordPress から送信します。</p>
-			</div>
-			<div class="safe-card">
-				<h3>Pro が通信する先</h3>
-				<p>ライセンス照合のための Freemius と、複数店舗機能で店舗が自ら登録した HTTPS 接続先だけです。銀行明細は外部へ送りません。</p>
-			</div>
-			<div class="safe-card">
-				<h3>確かめてから動く設計</h3>
-				<p>入金照合は承認した注文だけを入金済みにし、一括発行・一括キャンセル・複数店舗変更も一覧確認後に実行します。</p>
-			</div>
-			<div class="safe-card">
-				<h3>ライセンス停止時の透明性</h3>
-				<p>各画面にできること・止まること・残るものを明示。発行済みの帳票と保存した設定は消えません。</p>
-			</div>
-			<div class="safe-card">
-				<h3>削除時に消えるもの・残るもの</h3>
-				<p>削除時は接続設定・各種下書き・二重承認防止一時記録・予約ジョブを削除し、発行済み帳票・各設定・履歴・注文メモ・入金記録は残します。</p>
-			</div>
-		</div>
-
-		<h3 style="margin-top:28px">自動の試験で確かめている組み合わせ</h3>
-		<dl class="tested">
-			<dt>PHP</dt><dd>8.1・8.2・8.3・8.4</dd>
-			<dt>WordPress</dt><dd>6.5 と、試験の時点の最新版（7.2 確認済み）</dd>
-			<dt>WooCommerce</dt><dd>11.2.2・11.3.1（高性能注文ストレージ HPOS 有効状態）</dd>
-			<dt>マルチサイト</dt><dd>ネットワーク有効化状態での複数店舗価格変更と、Pro 削除時の後片付け</dd>
-		</dl>
-
-		<div class="honest-box">
-			<p style="margin-bottom:6px"><strong>税務の判断は、店舗と税理士がします</strong></p>
-			<p style="margin:0;font-size:14.5px;color:var(--sub)">TY 消費税ナビと Pro は、店舗が決めた消費税区分・税率・設定のとおりに記録し、帳票と資料を作る道具です。商品の消費税区分や、帳票の記載、会計ソフトの税区分の選び方をソフトが判断することはありません。</p>
-		</div>
-
-		<figure class="bento-shot" style="margin-top:20px;max-width:680px">
-			<img src="img/license-paused.webp" width="1280" height="573" alt="ライセンスが有効でない間の案内" data-zoom loading="lazy" decoding="async" style="height:auto">
-			<figcaption>ライセンスが有効でない間に各画面へ出る案内（見本）</figcaption>
-		</figure>
-	</div>
-</section>
-
-<!-- ================= 11. 6-PIN INTERACTIVE CHECKOUT GUIDE ================= -->
-<section id="flow" class="paper">
-	<div class="wrap">
-		<div class="sec-head" data-reveal>
-			<span class="kicker">購入・お試しガイド（英語画面の日本語ピン解説）</span>
-			<h2>購入の流れと Freemius 決済画面の見方</h2>
-			<p class="lead">販売代行の Freemius（米国）の画面は英語です。画像上の番号ピンまたは右の項目を押すと、対応する入力欄が確認できます。</p>
-		</div>
-
-		<ol class="steps narrow" style="margin-bottom:28px" data-reveal>
-			<li>先に無料の TY 消費税ナビと WooCommerce を WordPress に導入して有効化します。</li>
-			<li><a href="#try">お試しのボタン</a>から申し込みます（Email address・First name・Last name のみ、カード欄なし）。</li>
-			<li>届いたメールから Pro の ZIP をダウンロードし、「プラグイン → 新規追加 → アップロード」で有効化します。</li>
-			<li>管理画面の「TY 消費税ナビ → Pro のライセンス」へメール記載のライセンスキーを入力します。</li>
-		</ol>
-
-		<div class="howto-grid" data-reveal>
-			<div>
-				<div class="pin-list">
-					<button type="button" class="pin-item is-active" data-pin-item="1"><span class="pin-num">1</span><span><b>Email address（メールアドレス）</b>ライセンスキーと英語の領収書 PDF が届きます。</span></button>
-					<button type="button" class="pin-item" data-pin-item="2"><span class="pin-num">2</span><span><b>First name / Last name（名・姓）</b>ローマ字で入力します（例：Taro / Yamada）。</span></button>
-					<button type="button" class="pin-item" data-pin-item="3"><span class="pin-num">3</span><span><b>Card / PayPal（支払い方法）</b>クレジットカード・デビットカード、または PayPal を選びます。</span></button>
-					<button type="button" class="pin-item" data-pin-item="4"><span class="pin-num">4</span><span><b>Card number / Expiry / Security code</b>カード番号・有効期限（月/年）・裏面3桁（Amex は表面4桁）。</span></button>
-					<button type="button" class="pin-item" data-pin-item="5"><span class="pin-num">5</span><span><b>Country / Postal code</b>国は Japan のまま、郵便番号を入力（例：1000001）。</span></button>
-					<button type="button" class="pin-item" data-pin-item="6"><span class="pin-num">6</span><span><b>Pay Once / Review Order</b>Pay Once は買い切り切替スイッチ。Review Order で確認画面へ進みます。</span></button>
-				</div>
-				<dl class="words">
-					<dt>Annual / One Time</dt><dd>年額 / 買い切り</dd>
-					<dt>Today's total</dt><dd>今回のお支払い額（USD）</dd>
-					<dt>Have a promotional code?</dt><dd>クーポン欄（空欄で可）</dd>
-					<dt>Enter license key</dt><dd>既存ライセンス更新用（新規は不要）</dd>
-				</dl>
-			</div>
-
-			<figure>
-				<div class="pin-stage">
-					<img src="img/freemius-checkout.webp" width="1280" height="2205" alt="Freemius の購入画面（1サイト・年額の場合）" loading="lazy" decoding="async">
-					<button type="button" class="pin-btn is-active" style="left:8%;top:33.5%" data-pin="1" aria-label="1 Email address">1</button>
-					<button type="button" class="pin-btn" style="left:55%;top:33.5%" data-pin="2" aria-label="2 First and Last name">2</button>
-					<button type="button" class="pin-btn" style="left:8%;top:61%" data-pin="3" aria-label="3 Card or PayPal">3</button>
-					<button type="button" class="pin-btn" style="left:8%;top:70.5%" data-pin="4" aria-label="4 Card number">4</button>
-					<button type="button" class="pin-btn" style="left:8%;top:78.5%" data-pin="5" aria-label="5 Country and Postal code">5</button>
-					<button type="button" class="pin-btn" style="left:8%;top:92.5%" data-pin="6" aria-label="6 Review Order">6</button>
-				</div>
-				<figcaption class="note" style="margin-top:8px">購入画面（1サイト・年額の場合）。14日間お試しではカード入力欄は表示されません。</figcaption>
-			</figure>
-		</div>
-	</div>
-</section>
-
-<!-- ============================== 12. FAQ ============================== -->
-<section id="faq">
+<section id="faq" class="paper">
 	<div class="wrap narrow">
-		<div class="sec-head" data-reveal>
-			<span class="kicker">よくある質問（全18問）</span>
-			<h2>よくある質問</h2>
-		</div>
-
-		<div class="faq-tools">
-			<input type="search" class="faq-search" id="faq-search" placeholder="キーワードで絞り込む（例：弥生、ヤマト、返金、代引き、マルチサイト、領収書…）" aria-label="よくある質問を検索">
-			<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px">
-				<div class="pill-row">
-					<button type="button" class="pill is-active" data-faq-cat="all">すべて</button>
-					<button type="button" class="pill" data-faq-cat="free">無料版・連携</button>
-					<button type="button" class="pill" data-faq-cat="doc">帳票・税理士</button>
-					<button type="button" class="pill" data-faq-cat="ops">送り状・仕訳・銀行</button>
-					<button type="button" class="pill" data-faq-cat="billing">料金・返金・削除</button>
+		<div class="sec-head"><h2>よくある質問</h2></div>
+		<div class="faq-tools" hidden>
+			<input type="search" class="faq-search" id="faq-search" placeholder="言葉で探す（例：弥生、返金、代引）" aria-label="よくある質問を検索">
+			<div class="faq-bar">
+				<div class="pill-row" role="group" aria-label="質問の種類">
+					<button type="button" class="pill is-active" aria-pressed="true" data-faq-cat="all">すべて</button>
+					<button type="button" class="pill" aria-pressed="false" data-faq-cat="billing">料金・解約</button>
+					<button type="button" class="pill" aria-pressed="false" data-faq-cat="ops">送り状・銀行・会計</button>
+					<button type="button" class="pill" aria-pressed="false" data-faq-cat="doc">帳票</button>
+					<button type="button" class="pill" aria-pressed="false" data-faq-cat="free">相性・無料版</button>
 				</div>
-				<span class="faq-count" id="faq-count">表示中：18 / 18 問</span>
+				<span class="faq-count" id="faq-count" role="status"></span>
 			</div>
 		</div>
-
-		<details class="faq-item" data-fcat="free"><summary>無料版だけでも使えますか？</summary><p>はい。注文ごとの税額の記録、5種類の帳票の発行、月別の売上と返金、注文の監査、商品の一括変更、日本向けの購入手続きは、無料版の機能です。件数や期間の制限もありません。帳票の発行や月末の作業の回数が多く、手間を減らしたいときに Pro をお使いください。</p></details>
-		<details class="faq-item" data-fcat="doc"><summary>自動発行の帳票は、だれが確認するのですか？</summary><p>自動発行では、注文ごとの確認画面を通しません。そのかわり、無料版の「注文の帳票」画面と同じ確認を通った注文だけを発行し、通らなかった注文は発行せずに、理由と一緒に一覧と注文メモに残します。発行者・登録番号・端数処理は「帳票設定」に保存した内容を使い、スタッフがログインしていない間は、管理者が選んだ担当スタッフの名義で発行します。帳票の内容の責任は店舗にあります。オンにする前に、手で発行した帳票と見比べて、設定を確かめてください。</p></details>
-		<details class="faq-item" data-fcat="doc"><summary>税理士に確認が必要なのは、どんな点ですか？</summary>
-			<p>次の点は、ソフトでは決めません。店舗と税理士などの専門家で決めてください。</p>
-			<ul>
-				<li>商品ごとの消費税区分（無料版の「商品の一括変更と履歴」で店舗が設定します）</li>
-				<li>帳票の端数処理と、自動発行の帳票の取引年月日を注文日にするか発行日にするか</li>
-				<li>仕訳 CSV の勘定科目と、会計ソフトの税区分の選び方</li>
-				<li>月次の売上資料の数え方（作成した月に数え、返金は返金を作成した月に数える）が、店舗の経理に合っているか</li>
-				<li>返品や返金のときの適格返還請求書の発行（自動では発行しません）</li>
-			</ul>
-		</details>
-		<details class="faq-item" data-fcat="ops"><summary>会計ソフト用の仕訳 CSV は、どんな形式ですか？</summary><p>弥生会計（デスクトップ版）の仕訳インポート形式（25項目）で書き出します。freee 会計の他社会計ソフトインポート用の CSV を書き出します。マネーフォワード クラウド会計向けには、弥生会計の仕訳インポート形式のファイルを用意します。各社の会計ソフトでの実際の取り込みは、まだ確かめていません。お試しの期間に、少ない件数で取り込み結果を確かめてください。</p></details>
-		<details class="faq-item" data-fcat="ops"><summary>どの銀行の明細に対応していますか？</summary><p>実際の銀行のファイルでは、まだ確かめていません。銀行ごとの対応の一覧もありません。インターネットバンキングからダウンロードした CSV（UTF-8 または Shift_JIS）を読み込み、列は見出しの名前から判別します。判別できない列は自分で割り当て、割り当てに名前を付けて保存できます。お試しの間に、お使いの銀行の明細で確かめてください。新しい種類のファイルを使うときは、毎回、列の割り当てを確かめてください。</p></details>
-		<details class="faq-item" data-fcat="ops"><summary>送り状 CSV はどの配送会社に対応していますか？</summary><p>ヤマト運輸 B2 クラウド形式、佐川急便 e飛伝III 形式、日本郵便 ゆうプリR 形式、日本郵便 クリックポスト形式の4種類を用意しています。文字コードは Shift-JIS と UTF-8（BOM 付き）から選べます。各社の送り状発行ソフトでの実際の取り込みは、まだ確かめていません。お試しの期間に、少ない件数でテスト取り込みを確かめてください。</p></details>
-		<details class="faq-item" data-fcat="doc"><summary>購入者のセルフ領収書で、宛名を変えた二重発行は防げますか？</summary><p>「初回発行後に固定」をオン（初期値）にしておくと、購入者が1回目に確定した宛名と但し書きが注文に固定され、2回目以降の印刷では宛名と但し書きを変更できず、領収書に「再発行（2回目）」と表示されます。</p></details>
-		<details class="faq-item" data-fcat="billing"><summary>Pro を外したら、発行済みの帳票はどうなりますか？</summary><p>発行済みの帳票はそのまま残り、無料版の「注文の帳票」画面で開けます。Pro を「プラグイン」画面で削除すると、保存した店舗の接続、複数店舗の税率表の下書き、入金照合の下書き、同じ入金を同時に2回承認しないための一時的な記録、予約中の帳票の自動発行、入金照合の下書きを片付ける予約、未入金催促の定期実行予約を削除します。発行済みの帳票、帳票デザイン、送り状 CSV の荷送人設定と出力履歴、未入金催促の設定と催促履歴、購入者セルフ領収書の設定と発行履歴、会計ソフト用の仕訳の設定と最後に書き出した記録、自動発行の設定、注文ごとの自動発行の結果（一覧から外した記録を含む）と注文メモ、月次の売上資料の記録、店舗の状況レポート、税率表の依頼の記録、入金照合の設定と注文に記録した入金は残ります。マルチサイトでは、すべてのサイトで同じように削除します。</p></details>
-		<details class="faq-item" data-fcat="billing"><summary>ライセンスが有効でない間は、どうなりますか？</summary>
-			<p>各画面に、その機能でできること、止まること、そのまま残るものを表示します。残るものは次のとおりです。</p>
-			<ul>
-				<li>帳票の自動発行・一括発行：発行済みの帳票と、自動発行の設定</li>
-				<li>送り状 CSV・ピッキング一覧：保存した荷送人情報と、各注文の過去の出力日時</li>
-				<li>未入金催促・期限管理：保存した催促設定と、各注文の催促履歴</li>
-				<li>購入者セルフ領収書・帳票アーカイブ：保存した設定と、発行済みの帳票・セルフ領収書の履歴</li>
-				<li>会計ソフト用の仕訳：保存した勘定科目と税区分（ダウンロード済みのファイルには影響しません）</li>
-				<li>月次の売上資料：これまでの資料の記録</li>
-				<li>帳票デザイン：保存したデザイン（発行済みの帳票のデザインは変わりません）</li>
-				<li>入金照合：入金済みにした注文と、「履歴」タブ</li>
-				<li>複数店舗の機能：各店舗ですでに変更した価格・消費税区分・税率表、保存済みのレポート</li>
-			</ul>
-			<p>ライセンスが有効でない間にステータスが変わった注文には、自動で帳票を発行しません。必要な帳票は「注文の帳票」画面で発行してください。</p><p>年額を更新しなかった場合は、ライセンスが有効でない状態にはならず、Pro の機能はそのまま使えます。止まるのは新しい版の受け取りとサポートです。</p>
-		</details>
-		<details class="faq-item" data-fcat="billing"><summary>お試しが終わったらどうなりますか？終了の手続きは必要ですか？</summary><p>14日が過ぎても料金はかかりません。カードを登録していないので、終了の手続きも要りません。お試しが終わると Pro の操作は止まり、発行済みの帳票と保存した設定は残ります。購入して届いたライセンスキーを「Pro のライセンス」で入れれば、そのまま続けられます。</p></details>
-		<details class="faq-item" data-fcat="billing"><summary>返金はできますか？</summary><p>購入から14日以内なら、理由を問わず全額返金します。<a href="https://docs.google.com/forms/d/e/1FAIpQLSfSLP8WiMXe-OllE_s7lrEUvJwfhodS5lD_4Aneo2oqyHm_vw/viewform">お問い合わせフォーム</a>で「返金のご希望」を選んでご連絡ください。お支払いはドル建てのため、円で戻る額は、為替によって請求のときと変わることがあります。</p></details>
-		<details class="faq-item" data-fcat="billing"><summary>複数のサイトで使えますか？</summary><p>無料版は、何サイトでも無料で使えます。Pro は、1サイト・5サイト・サイト数無制限から選べます。数えるのは Pro を入れるサイトです。複数店舗の機能で接続される側の店舗には、無料版だけを入れれば足ります。</p></details>
-		<details class="faq-item" data-fcat="free billing"><summary>マルチサイトで使えますか？</summary><p>ネットワークで有効化した状態での複数店舗の価格変更と、Pro を削除したときの後片付けは、自動の試験で確かめています。マルチサイトでのライセンスの数え方は、購入前にお問い合わせください。</p></details>
-		<details class="faq-item" data-fcat="free"><summary>一緒に使えるプラグインは？</summary>
-			<ul>
-				<li>WooCommerce：必須です。試験しているのは 11.2.2 と 11.3.1 です。</li>
-				<li>TY 消費税ナビ（無料版）：必須です。有効にしたまま Pro を追加します。</li>
-				<li>TY Tax JP PDF Mail（無料の拡張）：有効にしていると、発行した適格請求書を注文完了メールなどに PDF で添付します。</li>
-				<li>Japanized for WooCommerce：有効な場合は、住所・配達・支払いの設定はそちらが優先され、無料版の購入手続きと支払いの設定は使われません。</li>
-			</ul>
-			<p>入金照合で読むふりがなは、無料版の購入手続きが保存するものです。ほかのプラグインが保存するふりがなは、保存先の名前を設定に足せば読めますが、どのプラグインの保存先かは確かめていません。</p>
-		</details>
-		<details class="faq-item" data-fcat="free ops"><summary>外部にデータを送りますか？</summary><p>無料版は、外部のサービスと通信しません。Pro が外部と通信するのは、ライセンスの有効化と契約状態の照合のために Freemius とやりとりするときと、複数店舗の機能で、店舗が登録した接続先に HTTPS で接続するときだけです。入金照合で読み込んだ明細は、このサイトのサーバーで読み、外部には送りません。</p></details>
-		<details class="faq-item" data-fcat="doc billing"><summary>Pro の購入の領収書は出ますか？適格請求書になりますか？</summary><p>購入後、英語の領収書（PDF）がメールで届きます。販売元は Freemius（米国）です。日本の適格請求書として扱えるかどうかは確かめていないので、必要な場合は購入前にお問い合わせください。</p><p>なお、Pro が店舗のお客様向けに発行する帳票とは別のものです。</p></details>
-		<details class="faq-item" data-fcat="free"><summary>管理画面は日本語ですか？</summary><p>はい。無料版も Pro も日本語訳を同梱していて、WordPress の言語が日本語なら日本語で表示されます。</p></details>
-		<details class="faq-item" data-fcat="billing"><summary>問い合わせはどこからできますか？</summary><p>購入前のご質問と、Pro（お試しを含む）のご質問は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSfSLP8WiMXe-OllE_s7lrEUvJwfhodS5lD_4Aneo2oqyHm_vw/viewform">お問い合わせフォーム</a>からどうぞ。日本語で、通常3営業日以内にメールで返信します。無料版の使い方のご質問は、<a href="https://wordpress.org/support/plugin/tystudio-japanese-tax-and-store-records/">WordPress.org のサポートフォーラム</a>でも受け付けます。注文番号・氏名・住所などの個人情報は書かないでください。個別の商品の税率など、税務上の判断にはお答えできません。</p></details>
+		<details class="faq-item" data-fcat="billing"><summary>お試しが終わると、勝手に料金がかかりますか？</summary><p>かかりません。お試しではカードを登録しないので、終了の手続きも要りません。14日が過ぎると Pro の操作が止まり、発行した帳票と設定は残ります。購入してライセンスキーを入れれば、続きから使えます。</p></details>
+		<details class="faq-item" data-fcat="billing"><summary>年額の更新を止めたら、使えなくなりますか？</summary><p>いいえ。入れてある版の Pro の機能は、期間が終わったあとも使えます。止まるのは、新しい版の受け取りとサポートです。ただし、返金を受けたときや、契約を解約してライセンスが有効でなくなったときは、Pro の機能が止まります。更新だけを止めたい場合に迷ったら、手続きの前にお問い合わせください。</p></details>
+		<details class="faq-item" data-fcat="billing"><summary>返金はできますか？</summary><p>購入から14日以内なら、理由を問わず全額返金します。<a href="https://docs.google.com/forms/d/e/1FAIpQLSfSLP8WiMXe-OllE_s7lrEUvJwfhodS5lD_4Aneo2oqyHm_vw/viewform">お問い合わせフォーム</a>で「返金のご希望」を選んでご連絡ください。支払いは米ドルなので、円で戻る額は、為替によって請求のときと変わることがあります。</p></details>
+		<details class="faq-item" data-fcat="billing"><summary>Pro の購入の領収書は、適格請求書になりますか？</summary><p>日本の適格請求書として扱えるかどうかは、確かめていません。販売元は Freemius（米国）です。必要な場合は、購入前にお問い合わせください。なお、Pro が店のお客様向けに発行する帳票とは別のものです。</p></details>
+		<details class="faq-item" data-fcat="billing"><summary>複数のサイトで使えますか？</summary><p>無料版は、何サイトでも使えます。Pro は、入れるサイトの数で1サイト・5サイト・無制限から選びます。複数店舗の機能で管理される側の店舗には、無料版だけを入れれば足ります。マルチサイトでのライセンスの数え方は、購入前にお問い合わせください。</p></details>
+		<details class="faq-item" data-fcat="ops"><summary>送り状 CSV は、そのまま送り状ソフトで使えますか？</summary><p>列の並びは、配送会社が公開している取り込みの仕様に合わせています。ただし、実際のソフトでの取り込みはまだ確かめていません。発送に使う前に、少ない件数で試してください。佐川急便は取り込みの画面で共通テンプレートを選び、ゆうプリR は配送の種類の登録が必要です。ヤマトは、契約の顧客コードと運賃管理番号を先に設定します。</p><p>版 1.0.0 で送り状 CSV を使っていた店は、画面のボタンで切り替えるまで、以前の列の並びのままです。</p></details>
+		<details class="faq-item" data-fcat="ops"><summary>どの銀行の明細で使えますか？</summary><p>実際の銀行のファイルでは、まだ確かめていません。CSV（UTF-8 か Shift_JIS、2MB・5,000行まで）を読み込み、見出しから列を判別します。判別できない列は自分で割り当てて、名前を付けて保存できます。お使いの銀行の明細は、お試しの間に確かめてください。</p></details>
+		<details class="faq-item" data-fcat="ops"><summary>催促メールが、間違って送られることはありませんか？</summary><p>自動の催促は、最初はオフです。オンにするときに、その後の注文だけにするか、以前の注文も含めるかを選べます。自分で送るときは、件数、送信先、本文を確認画面で確かめます。期限超過の日になった注文には、自動では送りません（催促の日を同じ日にした場合は、その日だけ送ります）。3日以上動いていなかったときは止まり、確認して再開するまで送りません。</p><p>銀行への入金が注文に反映される前に、行き違いで届くことはあります。初期の文面には、そのお断りを入れてあります。</p></details>
+		<details class="faq-item" data-fcat="ops"><summary>会計ソフト用の仕訳は、どんな形式ですか？</summary><p>弥生会計（デスクトップ版）と freee 会計は、それぞれの仕訳を読み込むための形式です。マネーフォワード クラウド会計向けは、弥生会計の形式のファイルを用意します。各社のソフトでの実際の取り込みは、まだ確かめていません。</p></details>
+		<details class="faq-item" data-fcat="doc"><summary>自動発行の帳票は、だれが確認しますか？</summary><p>自動発行では、1件ずつの確認画面を通りません。そのかわり、無料版で発行するときと同じ点検を通った注文だけに発行し、通らなかった注文は理由と一緒に一覧に残します。帳票の内容の責任は店にあります。オンにする前に、手で発行した帳票と見比べてください。</p></details>
+		<details class="faq-item" data-fcat="doc"><summary>プラグインを入れる前の注文にも、領収書を出せますか？</summary><p>出せません。購入手続きのときに記録した消費税区分をもとに発行するためです。商品に消費税区分を設定する前の注文と、管理画面で作った注文も同じです。金額を載せないギフト納品書だけは、無料版で発行できます。</p></details>
+		<details class="faq-item" data-fcat="doc"><summary>帳票は PDF で保存できますか？</summary><p>帳票を開いて、ブラウザーの印刷機能で「PDF に保存」を選んでください。帳票の PDF を注文メールに自動で添付する機能は、いまはありません。</p></details>
+		<details class="faq-item" data-fcat="doc"><summary>領収書の宛名を変えて、何枚も発行されませんか？</summary><p>「初回発行後に固定」がオン（初期値）なら、1回目の宛名と但し書きで固定されます。2回目からは変更できず、「再発行」と表示されます。</p></details>
+		<details class="faq-item" data-fcat="free"><summary>ほかの日本向けプラグインと一緒に使えますか？</summary><p>Japanized for WooCommerce が有効な場合は、住所、配達、支払いの設定はそちらが優先されます。無料版の購入手続きと支払いの設定は使いません。入金照合は注文のふりがなを使います。ほかのプラグインが保存したふりがなは、保存先の名前を設定に足すと読めますが、どのプラグインで読めるかは確かめていません。</p></details>
+		<details class="faq-item" data-fcat="free"><summary>管理画面は日本語ですか？</summary><p>はい。WordPress の言語が日本語なら、無料版も Pro も日本語で表示されます。</p></details>
+		<details class="faq-item" data-fcat="free billing"><summary>質問はどこからできますか？</summary><p>購入前の質問と Pro（お試しを含む）の質問は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSfSLP8WiMXe-OllE_s7lrEUvJwfhodS5lD_4Aneo2oqyHm_vw/viewform">お問い合わせフォーム</a>からどうぞ。日本語で、通常3営業日以内にメールで返信します。無料版の使い方は、<a href="https://wordpress.org/support/plugin/tystudio-japanese-tax-and-store-records/">WordPress.org のフォーラム</a>でも受け付けます。お客様の氏名や住所などの個人情報は書かないでください。個別の商品の税率など、税務の判断にはお答えできません。</p></details>
 	</div>
 </section>
 
-<!-- =========================== 13. CLOSING CTA =========================== -->
 <section id="support" class="dark">
-	<div class="wrap narrow" style="text-align:center">
-		<h2>まずは無料版で、注文の記録と帳票から。</h2>
-		<p style="color:#cfe0f2">帳票の発行・毎朝の送り状 CSV・未入金催促・月末の仕訳を減らしたくなったら、Pro を14日間ためしてからお決めください。カードの登録はいりません。</p>
-		<div class="cta-row" style="justify-content:center">
-			<a class="btn btn-amber" href="#try">Pro を14日間 無料で試す</a>
-			<a class="btn btn-ghost" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/?preview=1">無料版をブラウザで試す</a>
-			<a class="btn btn-ghost" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/">無料版を入れる</a>
+	<div class="wrap narrow">
+		<h2>14日間、自分の店の注文で確かめてください</h2>
+		<p>送り状ソフト、銀行の明細、会計ソフトに合うかどうかは、使ってみるのがいちばん確かです。カードの登録は要りません。</p>
+		<div class="cta-row">
+			<a class="btn btn-amber btn-lg" data-checkout="trial" href="https://checkout.freemius.com/plugin/47471/plan/83558/?trial=free&amp;language=ja_JP">14日間 無料で試す</a>
+			<a class="btn btn-ghost" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/">まず無料版を使う</a>
 		</div>
-		<p class="note">ご質問は<a href="https://docs.google.com/forms/d/e/1FAIpQLSfSLP8WiMXe-OllE_s7lrEUvJwfhodS5lD_4Aneo2oqyHm_vw/viewform" style="color:#fde68a">お問い合わせフォーム</a>から（日本語。通常3営業日以内に返信します）。</p>
+		<p class="note">迷ったら、<a href="https://docs.google.com/forms/d/e/1FAIpQLSfSLP8WiMXe-OllE_s7lrEUvJwfhodS5lD_4Aneo2oqyHm_vw/viewform">お問い合わせフォーム</a>へどうぞ（日本語。通常3営業日以内に返信します）。</p>
 	</div>
 </section>
 
 </main>
 
-<div class="sticky"><div class="wrap"><a class="btn btn-ghost btn-sm" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/?preview=1">無料版を試す</a><a class="btn btn-amber btn-sm" href="#try">Pro 14日無料</a></div></div>
+<div class="sticky" id="sticky"><div class="wrap"><a class="btn btn-ghost btn-sm" href="https://ja.wordpress.org/plugins/tystudio-japanese-tax-and-store-records/">無料版</a><a class="btn btn-amber btn-sm" data-checkout="trial" href="https://checkout.freemius.com/plugin/47471/plan/83558/?trial=free&amp;language=ja_JP">14日間 無料で試す</a></div></div>
 
 <footer class="bottom">
 	<div class="wrap">
 		<p><strong>TY 消費税ナビ Pro</strong> ／ 制作：<a href="https://tystudio-jp.github.io/#who">TYStudio</a></p>
 		<p>TYStudio のほかのプラグイン：<a href="https://tystudio-jp.github.io/eigyo-calendar/">営業日カレンダー Pro</a> ／ <a href="https://tystudio-jp.github.io/eigyo-guard/">営業メールガード</a> ／ <a href="https://tystudio-jp.github.io/kessai-guard/">Kessai Guard（WooCommerce の決済ガード）</a> ／ <a href="https://tystudio-jp.github.io/">製品の一覧</a></p>
-		<p>Pro の販売・決済は、ソフトウェア販売代行の Freemius, Inc.（米国）が販売元として行います。画面写真の店舗・注文・明細・データはすべて架空のものです。TY 消費税ナビは、WooCommerce や各社の会計ソフト・配送会社の開発元とは関係のない、独立したプラグインです。WordPress は WordPress Foundation の、WooCommerce は Automattic の商標です。弥生会計、freee 会計、マネーフォワード クラウド会計、B2 クラウド、e飛伝、ゆうプリR、クリックポストは、それぞれの会社の商標または登録商標です。</p>
+		<p>Pro の販売・決済は、ソフトウェア販売代行の Freemius, Inc.（米国）が販売元として行います。画面写真の店舗・注文・明細はすべて架空のものです。TY 消費税ナビは、WooCommerce や各社の会計ソフト・配送会社の開発元とは関係のない、独立したプラグインです。WordPress は WordPress Foundation の、WooCommerce は Automattic の商標です。弥生会計、freee 会計、マネーフォワード クラウド会計、B2 クラウド、e飛伝、ゆうプリR、クリックポストは、それぞれの会社の商標または登録商標です。</p>
 	</div>
 </footer>
 
-<script src="demo.js?v=20261222" defer></script>
+<script src="demo.js?v=20261224" defer></script>
 </body>
 </html>
