@@ -329,7 +329,13 @@ html:not(.js-ready) .js-only{display:none!important}
 .jump a{border:1px solid var(--line-2);border-radius:999px;padding:9px 16px;font-size:14.5px;font-weight:700;text-decoration:none;color:var(--navy);background:#fff}
 .jump a:hover{border-color:var(--accent)}
 .story{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;padding:34px 0;border-top:1px solid var(--line)}
-@media(min-width:900px){.story{grid-template-columns:1fr 1fr;gap:40px}.story:nth-of-type(even) .story-text{order:2}}
+/* Wide: the photo is close to its own size, with the notes below it, so that both columns end together. */
+@media(min-width:900px){.story{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);grid-template-rows:auto 1fr;gap:16px 36px}.story-text{grid-row:1/3}.story-text .ba{margin:0}.story .shot,.story-notes{grid-column:2}}
+#pro .must{margin:0 0 16px}
+.must{margin:0;font-size:14.5px;line-height:1.7}
+.story-notes{display:grid;gap:4px;align-content:start}
+details.small summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--accent-hi);padding:10px 0;width:fit-content}
+details.small ul{margin:0;padding-left:1.25em;font-size:14.5px;color:var(--sub)}
 .story:last-child{padding-bottom:0}
 .story-when{font-size:13.5px;font-weight:800;color:var(--teal);margin:0 0 4px}
 .story h3{font-size:clamp(20px,2vw,24px);margin-bottom:14px}
@@ -338,6 +344,8 @@ html:not(.js-ready) .js-only{display:none!important}
 .ba dt{font-size:13px;font-weight:800;margin-bottom:2px}
 .ba dd{margin:0;font-size:15.5px;line-height:1.75}
 .ba-before{background:#eef1f5;color:#3b4855}
+.ba-free{background:#fff;border:1px solid var(--line-2)}
+.ba-free dt{color:var(--accent)}
 .ba-after{background:var(--teal-soft);border:1px solid var(--teal-line)}
 .ba-after dt{color:var(--teal)}
 .cant{font-size:14.5px;color:var(--sub)}
@@ -365,7 +373,6 @@ details.fold[open] > summary::after{content:"－"}
 @media(min-width:860px){.fd-result{position:sticky;top:84px}}
 .fd-result ul{font-size:14.5px}
 .fd-result ul:empty{display:none}
-.time-box{margin-top:28px;background:var(--paper);border:1px solid var(--line-2);border-radius:var(--r-lg);padding:22px}
 .time-table{width:100%;border-collapse:collapse;font-size:15px}
 .time-table th,.time-table td{padding:8px 6px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
 .time-table tbody th{white-space:normal;font-weight:700}
@@ -373,16 +380,17 @@ details.fold[open] > summary::after{content:"－"}
 .time-table input{width:84px;min-height:44px;font:inherit;font-size:16px;text-align:right;padding:6px 8px;border:1px solid #8595a6;border-radius:8px;background:#fff;color:var(--ink)}
 .time-total{font-size:17px;margin:16px 0 4px}
 .time-total strong{font-size:28px;color:var(--navy)}
-@media(max-width:560px){.time-box{padding:16px 14px}.time-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.time-table tr{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}.time-table th,.time-table td{border:0;padding:4px 4px 4px 0}.time-table tbody th{grid-column:1/-1}.time-table input{width:74px}}
+@media(max-width:560px){.time-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.time-table tr{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}.time-table th,.time-table td{border:0;padding:4px 4px 4px 0}.time-table tbody th{grid-column:1/-1}.time-table input{width:74px}}
 .price-notes{margin-top:18px;font-size:14.5px;color:var(--sub)}
 .price-notes b,.price-notes strong{color:var(--ink)}
 #trust h3{margin-top:0}
 #trust .wrap > h3{margin:34px 0 12px;font-size:21px}
 #trust .sec-head + h3{margin-top:0}
-#trust .table-wrap + .note{margin-top:12px}
+#trust .table-wrap + .note,.shots2 + .note{margin-top:14px}
 table.keep th[scope=row]{color:var(--navy);width:34%}
 @media(max-width:640px){table.keep thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}table.keep tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}table.keep th[scope=row]{display:block;width:auto;border:0;padding:0 0 6px}table.keep td{display:flex;justify-content:space-between;gap:14px;border:0;padding:3px 0;text-align:right}table.keep td::before{content:attr(data-l);color:var(--sub);font-size:13.5px;text-align:left;flex:none}}
-.howto,.two{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:38px}
+.howto,.two{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.two{margin-top:38px}
 @media(min-width:900px){.howto{grid-template-columns:1.25fr 1fr;gap:36px}.two{grid-template-columns:1fr 1fr;gap:36px}}
 .howto .shot a{max-height:none}
 .howto h3,.two h3{font-size:21px}
@@ -400,10 +408,11 @@ table.keep th[scope=row]{color:var(--navy);width:34%}
 .feats h3{font-size:16.5px;margin-bottom:4px}
 .feats p{margin:0;font-size:14.5px}
 .feats .feat-note{color:var(--sub);font-size:13.5px;margin-top:4px}
-.shots3{display:grid;gap:14px;margin-top:20px}
-@media(min-width:640px){.shots3{grid-template-columns:1fr 1fr}}
-@media(min-width:1000px){.shots3{grid-template-columns:repeat(3,1fr)}}
-.shots3 .shot a{max-height:220px}
+.shots2{display:grid;gap:18px;margin-top:20px}
+@media(min-width:760px){.shots2{grid-template-columns:1fr 1fr}}
+.shots2 .shot a{max-height:340px}
+/* Phones: the photos stand in a row that is swiped, so that they do not push the text down. */
+@media(max-width:759px){.shots2{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 8px;scroll-padding-left:20px}.shots2 .shot{flex:0 0 84%;scroll-snap-align:start}.shots2 .shot a{max-height:210px}}
 table.cmp tbody th{font-weight:600}
 @media(max-width:560px){table.cmp td.c,table.cmp th.c{width:76px;padding-left:6px;padding-right:6px}table.cmp th,table.cmp td{padding:10px}.mark-yes{white-space:nowrap;padding:1px 8px}}
 .faq-tools[hidden]{display:none}
@@ -427,4 +436,61 @@ section.dark a:not(.btn){color:#fde68a}
 footer.bottom .wrap{overflow-wrap:anywhere}
 @media(max-width:760px){section{padding:48px 0}.hero{padding:26px 0 34px}.cta-row .btn-lg{width:100%}.shot a{max-height:330px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
-@media print{.sticky,header.top{display:none}}
+/* 無料版と Pro の比較表 */
+table.vs td{width:27%}
+table.vs th[scope=row]{width:auto}
+table.vs .grp th{background:var(--accent-soft);color:var(--navy);font-weight:800;font-size:14px}
+table.vs .is-more td:last-child{background:var(--teal-soft);font-weight:600}
+@media(max-width:640px){table.vs tbody tr{display:grid;grid-template-columns:1fr 1fr}table.vs th[scope=row],table.vs .grp th{grid-column:1/-1}table.vs tr.grp{padding:0;border-bottom:1px solid var(--line)}table.vs .grp th{display:block;padding:10px 14px}table.vs td,table.vs .is-more td:last-child{display:block;width:auto;background:none;font-weight:400;text-align:left}table.vs td::before{display:inline-block;margin-right:8px}table.vs .is-more{background:var(--teal-soft)}table.vs .is-more td:last-child{font-weight:600}}
+#move .steps{margin-bottom:22px}
+@media print{.sticky,header.top,.js-only,.nojs,.jump,.shot-zoom,.skip,.faq-tools{display:none!important}section{padding:18px 0}body{background:#fff}.story,.plan,.free-card,.safe-card,.shot,table.cmp tr,.feats li{break-inside:avoid}.shot a{max-height:none;overflow:visible}.shot img{max-height:120mm;width:auto;max-width:100%;margin:0 auto}.table-wrap{overflow:visible}details::details-content{content-visibility:visible!important;block-size:auto!important;opacity:1}.dark,.hero{background:#fff!important;color:#000}.dark *,.hero *{color:#000!important}}
+/* Phones: the same content in less height */
+.table-wrap + .note,.shots2 + .note{margin-top:14px}
+#move .shot{margin:0 0 6px}
+#move .shot a{max-height:560px}
+@media(max-width:640px){
+section{padding:40px 0}
+.lead{font-size:15.5px;line-height:1.7}
+.sec-head{margin-bottom:20px}
+.story{gap:12px;padding:26px 0}
+.ba{gap:0;margin:0;border:1px solid var(--line-2);border-radius:11px;overflow:hidden}
+.ba > div{border:0;border-radius:0;padding:9px 13px}
+.ba dd{font-size:15px;line-height:1.62}
+.shot a{max-height:220px}
+.jump a{padding:8px 12px;font-size:14px}
+table.keep tr{padding:9px 13px}
+table.vs .grp th{display:flex;justify-content:space-between;padding:8px 13px}
+table.vs .grp th::after{content:"無料版　 Pro";font-size:12.5px;font-weight:700}
+table.vs tr.sym{display:grid;grid-template-columns:minmax(0,1fr) 46px 40px;align-items:center}
+table.vs tr.sym th[scope=row]{grid-column:auto;padding:0 8px 0 0;font-size:14px;line-height:1.5}
+table.vs tr.sym td{padding:0;text-align:center}
+table.vs tr.sym td::before{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+table.vs tbody:last-child .grp th::after{content:none}
+.jump{display:none}
+table.vs tbody tr:not(.sym):not(.grp) td{padding:0 8px 0 0;font-size:14px;line-height:1.5}
+table.vs tbody tr:not(.sym):not(.grp) td::before{display:block;font-size:12px;font-weight:400}
+table.cols tbody tr{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 10px}
+table.cols th[scope=row]{grid-column:1/-1}
+table.cols td{display:block;padding:0;text-align:left;font-size:14px;line-height:1.5}
+table.cols td::before{display:block;font-size:12px}
+table.plain td{display:block;padding:0;text-align:left;line-height:1.55}
+table.plain td::before{display:none}
+table.plain th[scope=row]{padding-bottom:2px}
+.plan{padding:16px 18px}
+.plan .who{margin-bottom:6px}
+.price-row{padding:7px 0}
+.free-grid{gap:0;border:1px solid var(--line-2);border-radius:12px;background:#fff;overflow:hidden}
+.free-card{border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;padding:11px 14px}
+.free-card:last-child{border-bottom:0}
+.free-card h3{font-size:15.5px;margin-bottom:2px}
+.free-card p{line-height:1.62}
+.safe-grid{gap:8px}
+.safe-card{padding:12px 15px}
+.feats li{padding:11px 0}
+.feats p{line-height:1.62}
+.steps{gap:8px}
+.steps li{padding:10px 13px 10px 50px;font-size:14.5px}
+.steps li::before{top:10px;left:12px}
+#trust .wrap > h3{margin:26px 0 10px}
+.two{margin-top:28px;gap:18px}
+}

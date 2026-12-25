@@ -1,32 +1,37 @@
-# TY 消費税ナビ Pro（TYStudio Japanese Tax and Store Records）
+# TY 消費税ナビ Pro（TYStudio Japan Invoice & Consumption Tax for WooCommerce）
 
-> **In English:** TYStudio Japanese Tax and Store Records is a WordPress / WooCommerce plugin for Japanese consumption tax simulation, qualified invoices and receipts, per-line delivery and payment records, and store audits. The free edition is on [WordPress.org](https://wordpress.org/plugins/tystudio-japanese-tax-and-store-records/). This repository holds the Japanese product page of the paid add-on, TY 消費税ナビ Pro: https://tystudio-jp.github.io/shohizei-navi/
+> **In English:** TYStudio Japan Invoice & Consumption Tax for WooCommerce (until version 1.1.0: TYStudio Japanese Tax and Store Records) is a WordPress / WooCommerce plugin for qualified invoices, receipts and other order documents, consumption tax records per order line, and price changes for a tax rate change. The free edition is on [WordPress.org](https://wordpress.org/plugins/tystudio-japanese-tax-and-store-records/). This repository holds the Japanese product page of the paid add-on, TY 消費税ナビ Pro: https://tystudio-jp.github.io/shohizei-navi/
 
 WooCommerce で販売する日本の店舗向けの WordPress プラグイン「TY 消費税ナビ」（無料版）と、追加プラグイン「TY 消費税ナビ Pro」の紹介ページ（https://tystudio-jp.github.io/shohizei-navi/ ）のリポジトリです。プラグイン本体のコードは入っていません。
 
 ## 無料版でできること
 
-- 購入時に、明細ごとの消費税区分・取引の種類・税額を記録し、注文メールに税率別の内訳を追記
-- 5種類の帳票（適格請求書・適格返還請求書・領収書・納品書・ギフト納品書）の発行と控えの保存、マイアカウントからの閲覧
+- 購入時に、明細ごとの消費税区分・取引の種類・税額を記録。注文メールに税率別の内訳を載せるかどうかを選択
+- 入れる前の注文にも、消費税区分を後から記録して帳票を発行
+- 5種類の帳票（適格請求書・適格返還請求書・領収書・納品書・ギフト納品書）の発行と控えの保存、マイアカウントからの閲覧。会員でないお客様も、請求先のメールアドレスを入れて開ける
+- 注文一覧で選んだ50件までの帳票をまとめて発行・印刷。入金済みになったときに、請求書か領収書のどちらか1種類を自動発行（初期状態はオフ）
+- ロゴ・印影・色・印刷する項目・発行番号の形の設定と、同じ番号の訂正版（宛名・住所・但し書き・備考）
+- お客様が宛名と但し書きを入れて自分で発行する領収書（初期状態はオフ）
+- 弥生会計（デスクトップ版）用の仕訳 CSV（実際の取り込みは未確認）
+- ほかの帳票・購入手続きのプラグイン8製品からの設定の引き継ぎ（引き継げるものは製品によって違います）
 - 明細ごとの引渡し・領収記録と、税率変更をまたぐ差額精算の記録
 - 月別の売上と返金（税率・消費税区分ごとの集計・CSV 保存）と、注文の監査
 - SKU 価格の2時点比較、商品の一括変更（予約・復元つき）、税率 CSV、購入時の税率カレンダー
 - 日本向けの購入手続き（ふりがな、配達希望日・時間帯、休業期間）と、国内振込・郵便振替・店頭払い・代金引換の設定
 - 税込価格ブロック、特定商取引法に基づく表記ブロック、掲載価格の検索置換、指定日時のページプレビュー、施行日リハーサル
 
-無料版の機能に件数や期間の制限はなく、これからも無料です。
+無料版に使用期限はありません。まとめて発行・印刷できるのは、1回に50件までです。
 
 ## Pro で増えること
 
-- 帳票の自動発行（入金待ち・入金済み・完了のとき。初期状態はオフ）
+- 場面ごとの帳票の自動発行（入金待ち・入金済み・完了のとき。1つの注文に複数の帳票も可。初期状態はオフ）
 - 帳票の一括発行（期間と注文ステータスで選び、内容を確認してまとめて発行）
 - 送り状 CSV（ヤマト運輸 B2 クラウド・佐川急便 e飛伝III・日本郵便 ゆうプリR・クリックポストの公開資料に合わせた形式。各社のソフトでの実際の取り込みは未確認）とピッキング合計一覧
 - 未入金注文の催促メール（自動は初期状態オフ。自分で送るときは確認画面で対象を確認）と、期限超過注文の一括キャンセル（確認画面つき・自動ではキャンセルしない）
-- 購入者セルフ領収書（法人名などの宛名・但し書き指定、初回固定・再発行表示）と、期間指定の発行済み帳票アーカイブ ZIP（検索用索引 CSV 付き。2,000件を超えると複数に分割）
-- 会計ソフト用の仕訳 CSV（弥生会計デスクトップ版・freee 会計・マネーフォワード クラウド会計向け形式。各社のソフトでの実際の取り込みは未確認）
+- 期間を指定した発行済み帳票の保管用 ZIP（検索用索引 CSV 付き。2,000件を超えると複数に分割）
+- 会計ソフト用の仕訳 CSV（freee 会計の形式と、マネーフォワード クラウド会計向けの弥生会計の形式。各社のソフトでの実際の取り込みは未確認）
 - 月次の売上資料（1か月分を1つの ZIP にまとめ、過去月の変化確認つき）
 - 銀行明細の入金照合（候補を確認して承認した注文だけを入金済みに。実際の銀行のファイルでは未確認）
-- 帳票デザイン（ロゴ・印影・見出しの下線の色・配置）
 - 複数店舗の価格管理・税率表、店舗の状況レポート、WP-CLI
 
 ## 価格とお試し

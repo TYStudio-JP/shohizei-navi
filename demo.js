@@ -175,7 +175,7 @@
       }
 
       var titleMap = { invoice: '適格請求書', self: '領収書', delivery: '納品書', gift: 'ギフト納品書', refund: '適格返還請求書' };
-      var docNoMap = { invoice: 'INV-202612-0042', self: 'RCP-202612-0042', delivery: 'DLV-202612-0042', gift: 'GFT-202612-0042', refund: 'CRN-202612-0042' };
+      var docNoMap = { invoice: 'INV-202612-0042', self: 'RCP-202612-0043', delivery: 'DLV-202612-0042', gift: 'GFT-202612-0042', refund: 'CRN-202612-0042' };
 
       paperEl.style.setProperty('--doc-line', lineColor.value);
       paperEl.className = 'doc-paper' + (padSel.value === 'compact' ? ' is-compact' : (padSel.value === 'relaxed' ? ' is-relaxed' : ''));
@@ -519,12 +519,12 @@
         selfBody.innerHTML = '代金引換は、最初は対象外です。受け取る前の領収書は出ません。';
       } else if (isPaid) {
         selfBadge.className = 'ops-badge ok';
-        selfBadge.textContent = 'マイアカウントで発行可能';
-        selfBody.innerHTML = 'ログイン中の購入者が、宛名と但し書きを入れて発行します。1回目の内容で固定し、2回目からは<b>「再発行」</b>と表示します。';
+        selfBadge.textContent = 'お客様が発行可能';
+        selfBody.innerHTML = 'お客様が、宛名と但し書きを入れて発行します。会員でないお客様も、請求先のメールアドレスを入れて発行できます。1回目の内容で固定し、2回目からは<b>「再発行」</b>と表示します。';
       } else {
         selfBadge.className = 'ops-badge warn';
         selfBadge.textContent = '入金待ちのため非表示';
-        selfBody.innerHTML = '未入金・キャンセル注文にはセルフ領収書ボタンを表示しません。入金確認後に自動で表示されます。';
+        selfBody.innerHTML = '入金前とキャンセルの注文では、お客様は発行できません。入金を確認すると、発行の欄が表示されます。';
       }
 
       if (badTaxDemo) {
@@ -647,7 +647,7 @@
       } else if (rOrder !== rDeliv) {
         statusEl.className = 'reh-status is-hold';
         statusEl.textContent = '税率の変わり目をまたぐ注文です：購入時 ' + rOrder + '%（' + yen(gOrder) + '）→ 引渡時 ' + rDeliv + '%（' + yen(gDeliv) + '）';
-        detailEl.innerHTML = '税率の違いで <b>' + yen(diff) + '</b> の差が出ます。無料版は、支払い済みの金額をそのまま残し、<b>帳票の発行を保留</b>します。「引渡し後の差額精算」で差額と実際の入金・返金を照らし合わせて、承認の記録を残せます。入金や返金の操作と、税率ごとの訂正帳票は、店舗が別に対応します。';
+        detailEl.innerHTML = '税率の違いで <b>' + yen(diff) + '</b> の差が出ます。通信販売の例外に当てはまらない注文なら、無料版は支払い済みの金額をそのまま残し、<b>帳票の発行を保留</b>します。「引渡し後の差額精算」で差額と実際の入金・返金を照らし合わせて、承認の記録を残せます。入金や返金の操作と、税率ごとの訂正帳票は、店舗が別に対応します。';
       } else {
         statusEl.className = 'reh-status is-ok';
         statusEl.textContent = '購入時と引渡し時の税率は同じです（' + rOrder + '%・税込 ' + yen(gOrder) + '）';
@@ -852,26 +852,6 @@
   }
 
   /* =========================================================================
-   * 5. FILTERABLE COMPARISON MATRIX
-   * ========================================================================= */
-  function initCompareFilter() {
-    var root = document.getElementById('compare');
-    if (!root) return;
-    var btns = root.querySelectorAll('[data-cmp-filter]');
-    var rows = root.querySelectorAll('tbody tr[data-cat]');
-    btns.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var f = btn.getAttribute('data-cmp-filter');
-        btns.forEach(function (b) { b.classList.toggle('is-active', b === btn); b.setAttribute('aria-pressed', String(b === btn)); });
-        rows.forEach(function (tr) {
-          var cats = (tr.getAttribute('data-cat') || '').split(' ');
-          tr.classList.toggle('is-hidden', f !== 'all' && cats.indexOf(f) < 0);
-        });
-      });
-    });
-  }
-
-  /* =========================================================================
    * 6. 自己診断と、いまの手間の計算（どちらもブラウザの中だけ。送信も保存もしない）
    * ========================================================================= */
   function initFitDiagnosis() {
@@ -904,19 +884,22 @@
       var many = val('orders') !== 's';
       var need = [];
       if (val('ship') === 'hand') need.push('送り状 CSV とピッキング一覧：送り状ソフトへの手入力を減らせます');
-      if (val('receipt') === 'often') need.push('セルフ領収書：会員の購入者が、宛名を入れて自分で発行できます');
-      if (val('doc') === 'yes') need.push('帳票の自動発行・一括発行：1件ずつ開いて発行する作業を減らせます');
+      if (val('doc') === 'yes') need.push('場面ごとの自動発行・期間を選ぶ一括発行：請求書、領収書、納品書を出す作業を減らせます');
       if (form.querySelector('input[name="bank"]').checked) need.push('入金照合と未入金の催促：銀行の明細と注文を見比べる作業を減らせます');
-      if (val('acct') === 'csv') need.push('仕訳 CSV と月次の売上資料：会計ソフトへの手入力を減らせます');
+      if (val('acct') === 'csv') need.push('freee・マネーフォワード向けの仕訳 CSV と月次の売上資料：手入力と資料づくりを減らせます');
       if (val('sites') !== '1') need.push('複数店舗の価格・税率表の管理：1つのサイトから、確認しながら変更できます');
-      var cod = form.querySelector('input[name="cod"]').checked && (val('receipt') === 'often' || val('doc') === 'yes');
+      var cod = form.querySelector('input[name="cod"]').checked && val('doc') === 'yes';
       var plan = { '1': '1サイト 年額 $39', '5': '5サイト 年額 $79', u: 'サイト数無制限 年額 $149' }[val('sites')];
+      var free = [];
+      if (val('receipt') === 'often') free.push('領収書の依頼は、無料版でお客様が自分で発行できます。');
+      if (val('acct') === 'yayoi') free.push('弥生会計（デスクトップ版）用の仕訳 CSV も、無料版で作れます。');
+      free = free.join('');
       if (!need.length) {
-        show('無料版で足ります', '税額の記録、5種類の帳票、月別の売上集計は、無料版にそろっています。件数や期間の制限もありません。Pro はいまは要りません。', [], '無料版を見る', FREE);
+        show('無料版で足ります', '帳票の発行、お客様による領収書の発行、月別の売上集計は、無料版にそろっています。Pro はいまは要りません。' + free, [], '無料版を見る', FREE);
       } else if (!many && need.length === 1) {
-        show('まずは無料版をおすすめします', '注文がまだ多くなく、当てはまる作業も1つだけです。無料版を使ってみて、次の作業を手間に感じたら、そのとき Pro を試してください。', need, '無料版を見る', FREE);
+        show('まずは無料版をおすすめします', '注文がまだ多くなく、当てはまる作業も1つだけです。無料版を使ってみて、次の作業を手間に感じたら、そのとき Pro を試してください。' + free, need, '無料版を見る', FREE);
       } else {
-        show('Pro が役に立ちそうです', '次の作業に使えます（' + plan + '）。銀行の明細、送り状ソフト、会計ソフトとの相性は、14日間のお試しで先に確かめてください。' + (cod ? '代金引換の領収書は、自動発行の対象外です。代金を受け取ったことを確かめて発行します。' : ''), need, '14日間 無料で試す', TRIAL);
+        show('Pro が役に立ちそうです', '次の作業に使えます（' + plan + '）。銀行の明細、送り状ソフト、会計ソフトとの相性は、14日間のお試しで先に確かめてください。' + (cod ? '代金引換の領収書は、自動発行の対象外です。代金を受け取ったことを確かめて発行します。' : '') + free, need, '14日間 無料で試す', TRIAL);
       }
     }
     form.addEventListener('change', update);
@@ -1097,7 +1080,6 @@
     initOpsSimulator();
     initTaxRehearsal();
     initBankMatcher();
-    initCompareFilter();
     initFitDiagnosis();
     initTimeCalc();
     initHashDetails();
